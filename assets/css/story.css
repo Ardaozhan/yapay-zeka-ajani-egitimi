@@ -1,0 +1,24 @@
+/* Fixed canvas coordinates match the Reveal stage in deck.css. */
+.cv-sequence { position:absolute; left:550px; top:86px; width:1260px; transform-origin:left center }
+.cv-sequence svg { display:block; width:100% }
+.cv-sequence .trace { stroke-dasharray:1 }
+.sc-cover .cv-title { height:340px }
+.sc-cover .cv-q { left:1200px; width:624px; padding:36px; border-radius:0 }
+.sc-cover .qt { height:436px; line-height:1.17; letter-spacing:-.02em }
+.sc-cover .cv-num,.sc-cover .cv-tiles div { border-radius:0 }
+.sc-cover .cv-tiles div { box-sizing:border-box; width:176px }
+
+.sc-chat .ch-win { box-sizing:border-box }
+.sc-chat .ch-list { bottom:0; padding:30px 36px; gap:18px; justify-content:safe center }
+.sc-chat .bub { max-width:84%; flex:none; border-radius:0; padding:.36em .62em; line-height:1.27; overflow-wrap:anywhere }
+.sc-chat .typing { left:.62em; top:.82em; padding:0 }
+.sc-chat .ch-note { top:50%; transform:translateY(-50%); text-wrap:balance }
+
+.sc-compare .cp-col,.sc-compare .cp-lab { box-sizing:border-box }
+.sc-compare .cp-lab { line-height:1.12 }
+.sc-compare .cp-list { justify-content:safe center }
+.sc-compare .cp-it,.sc-compare .cp-bub { flex:none; overflow-wrap:anywhere }
+.sc-compare .cp-prose { line-height:1.28; padding:26px 42px }
+.sc-compare .cp-prose .cp-it { padding:0; text-wrap:pretty }
+.sc-compare .cp-col,.sc-compare .cp-it,.sc-compare .cp-ver { border-radius:0 }
+.sc-compare .cp-ver { padding:0 26px; line-height:1.12; text-align:center }

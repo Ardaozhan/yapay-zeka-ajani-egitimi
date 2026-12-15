@@ -305,8 +305,28 @@
       color: var(--ink);
       display: flex;
       justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 12px;
+    }
+
+    .open-deck {
+      display: inline-block;
+      padding: 8px 14px;
+      background: var(--ink);
+      color: #ffffff;
+      text-decoration: none;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      border: 2px solid var(--ink);
+    }
+
+    .open-deck:hover,
+    .open-deck:focus-visible {
+      background: var(--yel);
+      color: var(--ink);
+      outline: none;
     }
 
     /* Footer */
@@ -439,8 +459,8 @@
         </div>
       </div>
       <div class="break-strip">
-        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara</span>
-        <span>Çıktı: Doğrulanmış takip tablosu + videodan üretilen .md ders notu</span>
+        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara · Çıktı: Takip tablosu + videodan .md ders notu</span>
+        <a class="open-deck" href="gun1.html">1. Gün Sunumunu Aç →</a>
       </div>
     </section>
 
@@ -489,8 +509,8 @@
         </div>
       </div>
       <div class="break-strip">
-        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara</span>
-        <span>Çıktı: Tek .md kaynağından üretilen, filtrelenebilir canlı proje vitrini</span>
+        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara · Çıktı: Tek .md'den canlı proje vitrini</span>
+        <a class="open-deck" href="gun2.html">2. Gün Sunumunu Aç →</a>
       </div>
     </section>
 
@@ -540,8 +560,8 @@
         </div>
       </div>
       <div class="break-strip">
-        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara</span>
-        <span>Çıktı: Kendi projen için 5 satırlık AGENTS.md + ilk hafta yol haritası</span>
+        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara · Çıktı: 5 satırlık AGENTS.md + ilk hafta planı</span>
+        <a class="open-deck" href="gun3.html">3. Gün Sunumunu Aç →</a>
       </div>
     </section>
   </main>

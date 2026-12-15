@@ -1,0 +1,34 @@
+.sc-parallel .flow-origin,
+.sc-parallel .flow-result {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 46px;
+  line-height: 1.16;
+}
+.sc-parallel .flow-result { left: auto; right: 0; font-size: 42px; }
+.sc-parallel .flow-origin svg,
+.sc-parallel .flow-result svg { width: 172px; }
+.sc-parallel .flow-lines { position: absolute; inset: 0; pointer-events: none; }
+.sc-parallel .flow-lines svg { display: block; width: 100%; }
+.sc-parallel .flow-job {
+  position: absolute;
+  left: 550px;
+  width: 634px;
+  height: 170px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 46px;
+  line-height: 1.18;
+}
+.sc-parallel .flow-job svg { flex: 0 0 118px; width: 118px; }
+.sc-parallel strong { display: block; font-weight: 800; letter-spacing: -.025em; }
+.sc-parallel .flow-job .mono { margin-top: 12px; font-size: 36px; color: var(--mute); }

@@ -1,0 +1,72 @@
+/* 1920 × 1080 master. The original sample remains available at ?d=sample. */
+html[data-lecture] {
+  --ink:#101C34; --ground:#fff; --mute:#435271; --soft:#EDF3FF;
+  --line:#BBC9E6; --blue:#194BDE; --yel:#FFE253;
+  --sky:#91C9FF; --lil:#B7CEFF; --pink:#FFBCBA; --mint:#9FEACA;
+}
+[data-lecture] .scene {
+  --a:var(--blue) !important;
+  --a-t:#EDF3FF;
+  --a-m:var(--yel);
+}
+[data-lecture] .head {top:38px}
+[data-lecture] .slide-topic {
+  font:600 24px/1.25 var(--mono);
+  color:var(--blue);
+  margin-bottom:8px;
+  letter-spacing:-.01em;
+}
+[data-lecture] .slide-topic-top {
+  position:absolute;
+  left:96px;
+  top:36px;
+  margin-bottom:0;
+  z-index:2;
+}
+[data-lecture] .sc-bigtype .hero {top:84px}
+[data-lecture] .sc-recap .slide-topic-top {color:var(--yel)}
+[data-lecture] .sc-recap .lecture-summary {top:82px}
+[data-lecture] .reveal .head .ttl {letter-spacing:-.042em;line-height:1.12;text-align:left}
+[data-lecture] .cap {margin-top:12px}
+[data-lecture] .cap p {font-weight:600;color:#344568;letter-spacing:-.012em}
+[data-lecture] .scene .slide-position {font:600 24px/28px var(--mono)}
+[data-lecture] .dots i {height:7px;width:58px;border-radius:0}
+[data-lecture] .scene :is(.win,.ch-in,.bub,.ck-row,.ac-time,.ac-ex,.bt-tile,.dm-n,
+  .dm-n b,.dm-fb,.qz-o,.qz-why,.qz-o .lt,.ph-lab b,.ed-st,.cp-col,.cp-verdict,
+  .fo-list,.fo-row,.il-panel,.il-say,.il-pic,.br-b,.ck-tag,.ck-box) {
+  border-radius:0;box-shadow:none;
+}
+[data-lecture] .scene .win {border-width:4px}
+[data-lecture] .scene .hero .hl::after {background:var(--yel)}
+[data-lecture] .sc-break {background:var(--yel)}
+[data-lecture] .sc-activity .ac-time {background:var(--ink)}
+[data-lecture] .sc-activity .ac-time b {color:var(--yel)}
+[data-lecture] .sc-activity .ac-ex {background:#fff;border:0;padding-left:0}
+[data-lecture] .scene .dm-live i {display:none}
+[data-lecture] .scene .dm-live a {text-underline-offset:9px}
+[data-lecture] .sc-cover {background:var(--blue);color:white}
+[data-lecture] .sc-cover .dots i,[data-lecture] .sc-recap .dots i {background:white}
+.lecture-day,.lecture-title,.lecture-question,.lecture-names,.lecture-art,
+.lecture-summary,.lecture-points,.lecture-next {position:absolute;left:96px}
+.lecture-day {top:85px;font-size:56px;font-weight:800;line-height:1.2;color:var(--yel)}
+.lecture-title {top:214px;width:1090px;font-size:135px;font-weight:800;letter-spacing:-.055em;line-height:1.045}
+.lecture-title span {display:block;white-space:nowrap}
+.lecture-question {top:716px;width:1070px;height:195px;display:flex;align-items:center;
+  font-size:54px;font-weight:700;line-height:1.18;letter-spacing:-.025em;color:var(--yel)}
+.lecture-names {bottom:68px;font-size:34px;line-height:1.4;font-weight:600}
+.lecture-art {left:1170px;top:166px;width:685px;height:730px}
+.lecture-art svg {display:block;width:100%;height:100%}
+[data-lecture] .sc-recap {background:var(--ink);color:#fff}
+[data-lecture] .sc-recap .slide-position,
+[data-lecture] .sc-recap .slide-position b {color:#fff}
+.lecture-summary {top:66px;width:1728px;height:125px;line-height:1.15;
+  font-size:90px;letter-spacing:-.044em;font-weight:800}
+.lecture-points {top:214px;width:1728px}
+.lecture-point {height:176px;display:flex;gap:53px;align-items:center;border-bottom:2px solid #56667E}
+.lecture-point b {font:600 58px/1 var(--mono);color:var(--yel)}
+.lecture-point span {display:flex;align-items:center;flex:1;height:155px;line-height:1.18;
+  font-weight:700;font-size:57px;letter-spacing:-.02em}
+.lecture-next {top:800px;width:1728px;height:180px;display:flex;align-items:center;gap:55px}
+.lecture-next b {font-size:38px;font-weight:800;color:var(--yel)}
+.lecture-next span {display:flex;align-items:center;flex:1;height:168px;
+  font-size:46px;font-weight:600;line-height:1.19}

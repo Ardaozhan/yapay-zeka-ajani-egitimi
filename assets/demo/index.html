@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Proje Vitrini · Örnek Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="meta">Örnek Demo · profil.md kaynağından</div>
+      <h1>Arda · Proje Vitrini</h1>
+      <p class="lead">Bilgisayar Mühendisliği 4. Sınıf — web uygulamaları, veri araçları ve yapay zekâ destekli iş akışları.</p>
+    </header>
+
+    <nav class="filters" aria-label="Proje kategorileri">
+      <button type="button" class="on" data-filter="all" aria-pressed="true">Tümü (3)</button>
+      <button type="button" data-filter="web" aria-pressed="false">Web (2)</button>
+      <button type="button" data-filter="veri" aria-pressed="false">Veri (1)</button>
+    </nav>
+
+    <section class="grid" aria-live="polite">
+      <article class="card" data-cat="veri">
+        <div class="row">
+          <span class="cat">Veri</span>
+          <span class="num">01</span>
+        </div>
+        <h2>Kampüs Yemek Analizi</h2>
+        <p>Aylık yemek listelerini indirip kalori ve menü sıklığını özetleyen Python aracı.</p>
+        <div class="stack">Python · Pandas · Markdown</div>
+      </article>
+
+      <article class="card" data-cat="web">
+        <div class="row">
+          <span class="cat">Web</span>
+          <span class="num">02</span>
+        </div>
+        <h2>Topluluk Etkinlik Vitrini</h2>
+        <p>Öğrenci topluluklarının etkinliklerini tek ekranda filtreleyen hafif web sayfası.</p>
+        <div class="stack">HTML · CSS · JavaScript</div>
+      </article>
+
+      <article class="card" data-cat="web">
+        <div class="row">
+          <span class="cat">Web</span>
+          <span class="num">03</span>
+        </div>
+        <h2>Ders Notu Arama Aracı</h2>
+        <p>Markdown ders notları içinde anahtar kelime ve konu bazlı hızlı arama arayüzü.</p>
+        <div class="stack">JavaScript · JSON</div>
+      </article>
+    </section>
+
+    <footer class="foot">
+      Bu sayfa kayıt formu veya harici takip kodu içermez; yalnız <code>profil.md</code> verisini gösterir.
+    </footer>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.filters button');
+    const cards = document.querySelectorAll('.card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.filter;
+        buttons.forEach(b => {
+          const active = b === btn;
+          b.classList.toggle('on', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        cards.forEach(card => {
+          card.hidden = target !== 'all' && card.dataset.cat !== target;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
