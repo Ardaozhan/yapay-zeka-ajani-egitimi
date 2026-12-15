@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nitelikli Yapay Zekâ Ajanı Kullanımı · 3 Günlük Eğitim Programı</title>
+  <meta name="description" content="Üniversite öğrencileri için 3 günlük Nitelikli Yapay Zekâ Ajanı Kullanımı eğitim programı. Arda Özhan ve Muhammed Emin Efe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #101c34;
+      --mute: #435271;
+      --blue: #194bde;
+      --yel: #ffe253;
+      --soft: #edf3ff;
+      --line: #101c34;
+      --hair: #cbd5ea;
+      --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    /* Hero */
+    .hero {
+      background: var(--blue);
+      color: #ffffff;
+      border-bottom: 4px solid var(--ink);
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .hero-inner {
+      padding: 56px 0 48px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px 24px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.28);
+      font-family: var(--mono);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero-top strong {
+      color: var(--yel);
+    }
+
+    h1 {
+      margin: 28px 0 18px;
+      font-size: clamp(36px, 6vw, 68px);
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+      max-width: 16ch;
+    }
+
+    .hero-lead {
+      margin: 0;
+      max-width: 66ch;
+      font-size: clamp(17px, 2.2vw, 21px);
+      line-height: 1.5;
+      color: #edf3ff;
+      font-weight: 500;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 36px;
+      border: 2px solid var(--ink);
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .fact {
+      padding: 18px 20px;
+      border-right: 2px solid var(--ink);
+    }
+
+    .fact:last-child { border-right: 0; }
+
+    .fact span {
+      display: block;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    /* Day jump bar */
+    .jump {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #ffffff;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .jump-inner {
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+
+    .jump a {
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 16px 22px;
+      border-right: 2px solid var(--hair);
+      white-space: nowrap;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .jump a:hover,
+    .jump a:focus-visible {
+      background: var(--yel);
+      outline: none;
+    }
+
+    .jump a b {
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--blue);
+    }
+
+    /* Days */
+    main {
+      padding: 48px 0 72px;
+    }
+
+    .day {
+      margin-bottom: 56px;
+      border: 3px solid var(--ink);
+      background: #ffffff;
+      scroll-margin-top: 76px;
+    }
+
+    .day:last-child { margin-bottom: 0; }
+
+    .day-head {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      border-bottom: 3px solid var(--ink);
+    }
+
+    .day-num {
+      background: var(--yel);
+      border-right: 3px solid var(--ink);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .day-num b {
+      font-size: 46px;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .day-num span {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    .day-title {
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .day-title h2 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+
+    .day-title p {
+      margin: 0;
+      color: var(--mute);
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .halves {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .half {
+      padding: 26px 28px 30px;
+    }
+
+    .half:first-child {
+      border-right: 2px solid var(--ink);
+    }
+
+    .half-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 2px solid var(--hair);
+    }
+
+    .half-bar h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    .half-bar span {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--mute);
+    }
+
+    .topics {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .topics li {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--hair);
+      font-size: 16px;
+      line-height: 1.42;
+      font-weight: 600;
+    }
+
+    .topics li:last-child { border-bottom: 0; }
+
+    .topics li i {
+      font-style: normal;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--blue);
+      padding-top: 3px;
+    }
+
+    .break-strip {
+      background: var(--soft);
+      border-top: 2px solid var(--ink);
+      padding: 14px 28px;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 3px solid var(--ink);
+      background: var(--ink);
+      color: #ffffff;
+      padding: 28px 0;
+      font-size: 14px;
+    }
+
+    .foot-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px 24px;
+      align-items: center;
+    }
+
+    .foot-inner strong {
+      color: var(--yel);
+    }
+
+    @media (max-width: 820px) {
+      .wrap { padding: 0 18px; }
+      .hero-inner { padding: 36px 0 32px; }
+      .facts { grid-template-columns: 1fr; }
+      .fact { border-right: 0; border-bottom: 2px solid var(--ink); }
+      .fact:last-child { border-bottom: 0; }
+      .day-head { grid-template-columns: 1fr; }
+      .day-num {
+        border-right: 0;
+        border-bottom: 3px solid var(--ink);
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-between;
+        padding: 16px 20px;
+      }
+      .day-title { padding: 20px; }
+      .halves { grid-template-columns: 1fr; }
+      .half { padding: 22px 20px; }
+      .half:first-child {
+        border-right: 0;
+        border-bottom: 2px solid var(--ink);
+      }
+      .break-strip { padding: 12px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-top">
+        <span>3 Günlük Eğitim Programı</span>
+        <strong>Arda Özhan · Muhammed Emin Efe</strong>
+      </div>
+      <h1>Nitelikli Yapay Zekâ Ajanı Kullanımı</h1>
+      <p class="hero-lead">
+        Yapay zekâyı sadece soru sorulan bir sohbet kutusu olmaktan çıkarıp, bilgisayarda dosya okuyan, ürün üreten ve kendi düzenimizi hatırlayan bir yapay zekâ ajanına dönüştürmek için 3 günlük uygulamalı eğitim.
+      </p>
+      <div class="facts">
+        <div class="fact">
+          <span>Süre ve Akış</span>
+          <strong>60 dk + 10 dk ara + 60 dk</strong>
+        </div>
+        <div class="fact">
+          <span>Katılımcı Profili</span>
+          <strong>Üniversite Öğrencileri</strong>
+        </div>
+        <div class="fact">
+          <span>Yöntem</span>
+          <strong>Canlı Gösterim ve Uygulama</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="jump" aria-label="Günler">
+    <div class="wrap jump-inner">
+      <a href="#gun-1"><b>01</b> 1. Gün · Sohbetten Ajana</a>
+      <a href="#gun-2"><b>02</b> 2. Gün · Gerçek Üretim</a>
+      <a href="#gun-3"><b>03</b> 3. Gün · Kendi Ajan Sistemim</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <!-- 1. GÜN -->
+    <section class="day" id="gun-1">
+      <div class="day-head">
+        <div class="day-num">
+          <b>1.</b>
+          <span>GÜN · 120 DK</span>
+        </div>
+        <div class="day-title">
+          <h2>Sohbetten Ajana: Temeller ve İlk Görevler</h2>
+          <p>Sohbet etmekle iş yaptırmak arasındaki fark, modeller, popüler ajanlar ve videodan not çıkarma.</p>
+        </div>
+      </div>
+      <div class="halves">
+        <div class="half">
+          <div class="half-bar">
+            <h3>1. Yarı · Kavramlar ve Araçlar</h3>
+            <span>60 dakika</span>
+          </div>
+          <ol class="topics">
+            <li><i>01</i><span>Giriş</span></li>
+            <li><i>02</i><span>Yapay zekâyı nerede ve nasıl kullanıyorsunuz?</span></li>
+            <li><i>03</i><span>Yapay zekâyı ben nasıl kullanıyorum?</span></li>
+            <li><i>04</i><span>Yapay zekâ ajanına neden ihtiyaç duyuyorum?</span></li>
+            <li><i>05</i><span>Yapay zekâ ajanı nedir?</span></li>
+            <li><i>06</i><span>Yapay zekâ ajanı nereden kullanılır? (Terminal, kendi uygulamaları, kod editörü)</span></li>
+            <li><i>07</i><span>Yapay zekâ modelleri neden önemli?</span></li>
+            <li><i>08</i><span>Popüler yapay zekâ ajanları</span></li>
+          </ol>
+        </div>
+        <div class="half">
+          <div class="half-bar">
+            <h3>2. Yarı · Canlı Uygulama</h3>
+            <span>60 dakika</span>
+          </div>
+          <ol class="topics">
+            <li><i>09</i><span>Yapay zekâlara canlı görev verelim (Normal sohbet vs. ajan)</span></li>
+            <li><i>10</i><span>Yapay zekâ ajanı ile yaptığımız işi yorumlayalım</span></li>
+            <li><i>11</i><span>Yapay zekâ ajanına nasıl prompt yazılır?</span></li>
+            <li><i>12</i><span>Yapay zekâ ajanı bilgisayarda neler yapabilir?</span></li>
+            <li><i>13</i><span>Video izleyebilir mi?</span></li>
+            <li><i>14</i><span>Video izleterek notlar çıkarma (canlı demo)</span></li>
+            <li><i>15</i><span>Çıkarılan notlar ile .md dosyası oluşturma</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="break-strip">
+        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara</span>
+        <span>Çıktı: Doğrulanmış takip tablosu + videodan üretilen .md ders notu</span>
+      </div>
+    </section>
+
+    <!-- 2. GÜN -->
+    <section class="day" id="gun-2">
+      <div class="day-head">
+        <div class="day-num">
+          <b>2.</b>
+          <span>GÜN · 120 DK</span>
+        </div>
+        <div class="day-title">
+          <h2>Ajanla Gerçek Üretim: Site, Araç ve Belgeler</h2>
+          <p>Planlama disiplini, şablon görüntüyü kırma, tek bir nottan çalışan web sitesi ve hata düzeltme.</p>
+        </div>
+      </div>
+      <div class="halves">
+        <div class="half">
+          <div class="half-bar">
+            <h3>1. Yarı · Üretim Disiplini</h3>
+            <span>60 dakika</span>
+          </div>
+          <ol class="topics">
+            <li><i>01</i><span>Giriş — Dün ne yaptık, bugün ne yapacağız?</span></li>
+            <li><i>02</i><span>Yapay zekâ ajanı ile neler üretebiliriz?</span></li>
+            <li><i>03</i><span>Hemen "yap" demek neden kötü sonuç verir?</span></li>
+            <li><i>04</i><span>Önce plan yaptırmak</span></li>
+            <li><i>05</i><span>Ajana ne istediğini ve ne istemediğini söylemek</span></li>
+            <li><i>06</i><span>Yapay zekâ şablon görüntüsünden nasıl kurtuluruz?</span></li>
+            <li><i>07</i><span>Dosya yazdırmadan önce planı görüp onaylamak</span></li>
+          </ol>
+        </div>
+        <div class="half">
+          <div class="half-bar">
+            <h3>2. Yarı · Sıfırdan Canlı Üretim</h3>
+            <span>60 dakika</span>
+          </div>
+          <ol class="topics">
+            <li><i>08</i><span>Tek bir .md dosyasından web sitesi yaptıralım</span></li>
+            <li><i>09</i><span>Çıkan siteyi tarayıcıda ve kodda inceleyelim</span></li>
+            <li><i>10</i><span>Hatayı ajana nasıl anlatıp düzelttiririz?</span></li>
+            <li><i>11</i><span>Canlı tasarım ve özellik ekleme</span></li>
+            <li><i>12</i><span>Telefonda ve bilgisayarda son kontrol</span></li>
+            <li><i>13</i><span>Sadece site mi? Küçük araç, script, PDF tablosu ve sunum</span></li>
+            <li><i>14</i><span>Siz ne yaptırmak isterdiniz? (Birlikte deneme)</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="break-strip">
+        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara</span>
+        <span>Çıktı: Tek .md kaynağından üretilen, filtrelenebilir canlı proje vitrini</span>
+      </div>
+    </section>
+
+    <!-- 3. GÜN -->
+    <section class="day" id="gun-3">
+      <div class="day-head">
+        <div class="day-num">
+          <b>3.</b>
+          <span>GÜN · 120 DK</span>
+        </div>
+        <div class="day-title">
+          <h2>Kendi Ajan Sistemim: Hafıza, Kurallar ve Çoklu Ajan</h2>
+          <p>İkinci beyin, kural dosyaları, skill şablonları, paralel rol ayrımı ve ücretsiz başlangıç planı.</p>
+        </div>
+      </div>
+      <div class="halves">
+        <div class="half">
+          <div class="half-bar">
+            <h3>1. Yarı · Sistem Mimarisi</h3>
+            <span>60 dakika</span>
+          </div>
+          <ol class="topics">
+            <li><i>01</i><span>Giriş</span></li>
+            <li><i>02</i><span>Her yeni sohbette her şeyi baştan anlatma sorunu</span></li>
+            <li><i>03</i><span>İkinci beyin nedir? (Obsidian ve .md notları)</span></li>
+            <li><i>04</i><span>Ajan benim notlarımı nasıl okuyor?</span></li>
+            <li><i>05</i><span>Kural dosyası nedir? (AGENTS.md ve CLAUDE.md)</span></li>
+            <li><i>06</i><span>Skill nedir? Tekrarlayan işi tek komuta indirmek</span></li>
+            <li><i>07</i><span>Tek ajan neden yetmiyor?</span></li>
+            <li><i>08</i><span>Çoklu ajan ve rol ayrımı (Yazar, Kodcu, Denetçi)</span></li>
+          </ol>
+        </div>
+        <div class="half">
+          <div class="half-bar">
+            <h3>2. Yarı · Canlı Sistem Turu</h3>
+            <span>60 dakika</span>
+          </div>
+          <ol class="topics">
+            <li><i>09</i><span>Benim gerçek sistemim nasıl çalışıyor? (Demo klasörü)</span></li>
+            <li><i>10</i><span>Canlı demo: Nottan bağlam çekip işi rollere bölelim</span></li>
+            <li><i>11</i><span>Paralel çalışmada dosya sınırı kuralı</span></li>
+            <li><i>12</i><span>Denetçi ajana kontrol ettirme</span></li>
+            <li><i>13</i><span>Biten işi tekrar nota kaydetme</span></li>
+            <li><i>14</i><span>Ücretsiz ve öğrenci araçlarıyla nereden başlarsın?</span></li>
+            <li><i>15</i><span>Kendi ilk kural dosyanı yaz ve kapanış</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="break-strip">
+        <span>1. Yarı ve 2. Yarı arasında 10 dakika ara</span>
+        <span>Çıktı: Kendi projen için 5 satırlık AGENTS.md + ilk hafta yol haritası</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span><strong>Nitelikli Yapay Zekâ Ajanı Kullanımı</strong> · 3 Günlük Üniversite Eğitimi</span>
+      <span>Arda Özhan · Muhammed Emin Efe</span>
+    </div>
+  </footer>
+</body>
+</html>
