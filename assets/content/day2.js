@@ -46,9 +46,9 @@ window.DECK = {
             "kind": "program",
             "caption": "Üretim alanları",
             "lines": [
-              "Web|Kişisel site, portfolyo, topluluk sayfası",
-              "Araç|Küçük Python scriptleri ve hesaplayıcılar",
-              "Belge|PDF özetleri, tablolar ve sunumlar"
+              "Web|Site ve portfolyo",
+              "Araç|Python ve script",
+              "Belge|PDF, tablo, sunum"
             ]
           },
           {
@@ -706,9 +706,9 @@ window.DECK = {
             "kind": "program",
             "caption": "Ajan ne yapar?",
             "lines": [
-              "PDF|Tüm makaleleri tarayıp özetler",
-              "Tablo|Yazar, yıl ve sonuçları kıyaslar",
-              "Sunum|Ana başlıkları slayt taslağı yapar"
+              "PDF|Makaleleri özetler",
+              "Tablo|Sonuçları kıyaslar",
+              "Sunum|Slayt taslağı yazar"
             ]
           },
           {

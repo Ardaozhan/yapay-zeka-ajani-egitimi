@@ -54,9 +54,9 @@ window.DECK = {
             "kind": "program",
             "caption": "Kullandığım yerler",
             "lines": [
-              "Okul|Ders notu, rapor ve araştırma",
-              "Proje|Kod yazma, test ve hata çözme",
-              "Düzen|Planlama ve not arşivi"
+              "Okul|Ders notu ve rapor",
+              "Proje|Kod ve hata çözme",
+              "Düzen|Plan ve not arşivi"
             ]
           },
           {
