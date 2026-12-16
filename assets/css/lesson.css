@@ -37,6 +37,7 @@ html[data-lecture] {
   border-radius:0;box-shadow:none;
 }
 [data-lecture] .scene .win {border-width:4px}
+[data-lecture] .scene .il-row {height:auto;min-height:88px;padding:12px 14px;line-height:1.2;overflow:visible}
 [data-lecture] .scene .hero .hl::after {background:var(--yel)}
 [data-lecture] .sc-break {background:var(--yel)}
 [data-lecture] .sc-activity .ac-time {background:var(--ink)}
