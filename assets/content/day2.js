@@ -281,9 +281,9 @@ window.DECK = {
       "minutes": 4,
       "data": {
         "tiles": [
-          ["Hafıza dolar", "Eski mesajlar ve loglar pencereyi şişirir"],
-          ["Kurallar unutulur", "Baştaki talimatlar geride kalır"],
-          ["Hata tekrarlar", "Aynı yanlışa dönüp durmaya başlar"]
+          ["Hafıza", "Eski mesajlar ve loglar pencereyi şişirir"],
+          ["Kurallar", "Baştaki talimatlar geride kalır"],
+          ["Tekrar", "Aynı yanlışa dönüp durmaya başlar"]
         ]
       },
       "notes": "11. Bağlam şişmesi: Aynı sohbette 40 mesaj boyunca uğraştığında ajanın kalitesi gözle görülür şekilde düşer. Çünkü pencere eski denemeler ve hatalı çıktılarla dolar.",
@@ -528,7 +528,7 @@ window.DECK = {
       "data": {
         "goal": "Aynı 6 kuralla *profil.md* notundan çalışan bir web sitesi ürettirelim.",
         "promptTitle": "Ajana verdiğimiz komut",
-        "prompt": "Yalnız profil.md verisiyle Türkçe tek sayfa portfolyo yap. Üstte ad, bölüm ve kısa özet; altta 3 proje kartı ve çalışan kategori filtresi ('Tümü', 'Web', 'Veri') olsun. Sahte proje, kayıt formu ve klişe gradyan olmasın. Önce planı göster, onaylayınca index.html ve style.css yaz.",
+        "prompt": "Yalnız profil.md verisiyle Türkçe tek sayfa portfolyo yap. Üstte özet, altta 3 proje kartı ve 'Tümü / Web / Veri' filtresi olsun. Sahte bilgi, form ve gradyan olmasın. Önce planı göster.",
         "notice": [
           "Önce planı gösterip onay bekledi mi?",
           "Tüm bilgiler profil.md ile tutuyor mu?",

@@ -247,9 +247,9 @@ window.DECK = {
       "title": "Tek ajan neden *yetmiyor*?",
       "data": {
         "tiles": [
-          ["Sohbet şişer", "Uzadıkça baştaki kuralları unutmaya başlar"],
-          ["Kendi hatasını görmez", "Yazan ajan kendi işine kolayca 'tamam' der"],
-          ["Yavaş kalır", "İlgisiz işler tek kuyrukta birbirini bekler"]
+          ["Şişer", "Sohbet uzadıkça baştaki kuralları unutur"],
+          ["Körleşir", "Yazan ajan kendi hatasını zor görür"],
+          ["Yavaşlar", "İlgisiz işler tek kuyrukta birbirini bekler"]
         ]
       },
       "minutes": 4,
@@ -442,7 +442,7 @@ window.DECK = {
       "data": {
         "goal": "Ajan önce *notları okusun*, sonra işi *iki role* bölüp yürütüp denetlesin.",
         "promptTitle": "Ana ajana verdiğimiz komut",
-        "prompt": "AGENTS.md, proje.md ve son-oturum.md dosyalarını oku. İşi iki ayrı role böl: (1) Yazar yalnız metin.md özetlerini tek cümleye indirsin, (2) Kodcu yalnız style.css mobil taşmasını düzeltsin. İkisi bitince Denetçi kontrol raporu çıkarsın.",
+        "prompt": "AGENTS.md, proje.md ve son-oturum.md dosyalarını oku. İşi böl: Yazar yalnız metin.md'yi kısaltsın, Kodcu yalnız style.css mobil taşmasını çözsün. Bitince Denetçi rapor çıkarsın.",
         "notice": [
           "Ajan önceki kararları nottan yakaladı mı?",
           "Yazar ve Kodcu yalnız kendi dosyasına mı dokundu?",
