@@ -423,69 +423,43 @@ window.DECK = {
       "title": "Dağınık klasörü tek komutla düzenleme",
       "minutes": 4,
       "data": {
-        "folder": "Odevler",
+        "folder": "1-daginik-klasor",
         "image": "rapor.png",
-        "request": "Bu klasördeki 50 karışık dosyayı ders adına ve tarihe göre düzenli klasörlere ayır.",
+        "request": "1-daginik-klasor/ içindeki 15 dosyayı incele. Alt klasör planı çıkar, onay almadan taşıma.",
         "refuse": "Normal sohbette bilgisayarındaki klasöre dokunup dosyaları düzenleyemem.",
         "steps": [
-          { "text": "50 dosya tarandı ve plan sunuldu", "ok": true },
+          { "text": "15 dosya tarandı ve plan sunuldu", "ok": true },
           { "text": "Onay sonrası dosyalar taşınıyor...", "spin": true },
           { "text": "Tüm dosyalar düzenli klasörlendi", "ok": true }
         ]
       },
-      "notes": "17. Canlı demo 1 (2. Yarı · 60 dk): İlk canlı örneğimiz kod veya web sitesi değil; herkesin yaşadığı dağınık klasör derdi. Ajana önce planı soruyoruz, onay verince 1 saatlik işi 10 saniyede düzenliyor.",
-      "guide": "Canlıda küçük bir örnek klasörü düzenlettirebilir veya terminalde script ürettirip gösterebilirsiniz.",
+      "notes": "17. Canlı demo 1 (2. Yarı · 60 dk): İlk canlı örneğimiz kod veya web sitesi değil; herkesin yaşadığı dağınık klasör derdi. Ajana önce planı soruyoruz, onay verince 15 dosyayı 10 saniyede düzenliyor.",
+      "guide": "Masaüstündeki 2. gün/1-daginik-klasor/ klasöründe PROMPTLAR.md Demo 1 komutunu çalıştırın.",
       "caps": [
-        "Ajan önce neyi nereye taşıyacağını planlar, onaylayınca saniyeler içinde düzenler."
+        "Prompt: '1-daginik-klasor/ içindeki 15 dosyayı incele, plan çıkar, onay almadan taşıma.'"
       ],
       "capAt": [0]
     },
     {
-      "type": "illustration",
-      "topic": "2. Yarı · Canlı Demo 2: PDF ve Notlar",
-      "title": "PDF ve notlardan karşılaştırma tablosu çıkarma",
+      "type": "demo",
+      "topic": "2. Yarı · Canlı Demo 2: Makale ve Notlar",
+      "title": "5 makaleden karşılaştırma tablosu çıkarma",
       "minutes": 5,
       "data": {
-        "panels": [
-          {
-            "kind": "idea",
-            "caption": "Dağınık kaynaklar",
-            "lines": [
-              "5 makale PDF'i, 2 ders notu ve bir veri dosyası var."
-            ]
-          },
-          {
-            "kind": "program",
-            "caption": "Ajan ne yapar?",
-            "lines": [
-              "PDF|Makaleleri özetler",
-              "Tablo|Sonuçları kıyaslar",
-              "Sunum|Slayt taslağı yazar"
-            ]
-          },
-          {
-            "kind": "tasks",
-            "caption": "Kontrol adımı",
-            "lines": [
-              "Kaynak|Her satırı makaleyle eşleştir",
-              "Sayı|İstatistikleri ham veriyle doğrula",
-              "Kaydet|Düzenli .md dosyası yaz"
-            ]
-          },
-          {
-            "kind": "phone",
-            "caption": "Hazır çıktı",
-            "lines": [
-              "Karşılaştırma tablosu hazır",
-              "Tek satır kod yazmadan saatler kazandı"
-            ]
-          }
-        ]
+        "goal": "5 makaleden *tek komutla tablo* çıkaralım ve gizli eksikleri yakalayalım.",
+        "promptTitle": "Canlı Demo 2 · Ajana vereceğimiz prompt",
+        "prompt": "2-makale-ve-notlar/ içindeki 5 makaleyi oku. Yazar, Yıl, Örneklem ve Ana Bulgu tablosu hazırla. Eksikse 'belirsiz' yaz, iki farklı sayı varsa önce bana sor.",
+        "notice": [
+          "2. makalede yayın yılı olmadığını yakaladı mı?",
+          "4. makaledeki 40 pilot / 210 ana çalışma farkını sordu mu?",
+          "Ham dosyalara dokunmadan yeni .md kaydetti mi?"
+        ],
+        "fallback": "2-makale-ve-notlar/ içindeki 5 dosya + anket_verisi.csv üzerinden inceleyelim."
       },
-      "notes": "18. Canlı demo 2: Ödev, tez veya sunum hazırlarken 5 farklı kaynağı tek klasöre koyup ajandan karşılaştırma tablosu çıkarmasını isteyebilirsin. Önemli olan 'dosyada olmayanı uydurma' kuralını eklemek.",
-      "guide": "1. gündeki staj ilanları tablosuyla benzer mantığın makale/PDF işinde de çalıştığını gösterin.",
+      "notes": "18. Canlı demo 2: Ödev, tez veya sunum hazırlarken 5 kaynağı tek klasöre koyup karşılaştırma tablosu çıkarabilirsin. 2. makalede yıl yok, 4. makalede iki örneklem sayısı var — bakalım ajan yakalayacak mı?",
+      "guide": "PROMPTLAR.md Demo 2 komutunu canlı çalıştırın.",
       "caps": [
-        "Birden fazla PDF ve nottan dakikalar içinde karşılaştırma tablosu çıkarabilirsin."
+        "Birden fazla makale ve nottan dakikalar içinde doğrulanmış tablo çıkarabilirsin."
       ],
       "capAt": [0]
     },
@@ -527,8 +501,8 @@ window.DECK = {
       "minutes": 8,
       "data": {
         "goal": "Aynı 6 kuralla *profil.md* notundan çalışan bir web sitesi ürettirelim.",
-        "promptTitle": "Ajana verdiğimiz komut",
-        "prompt": "Yalnız profil.md verisiyle Türkçe tek sayfa portfolyo yap. Üstte özet, altta 3 proje kartı ve 'Tümü / Web / Veri' filtresi olsun. Sahte bilgi, form ve gradyan olmasın. Önce planı göster.",
+        "promptTitle": "Canlı Demo 3 · Ajana vereceğimiz prompt",
+        "prompt": "Yalnız 3-web-sitesi/profil.md verisiyle Türkçe tek sayfa portfolyo yap. Üstte özet, altta 3 proje kartı ve 'Tümü / Web / Veri' filtresi olsun. Sahte bilgi, form ve gradyan yok. Önce planı göster.",
         "notice": [
           "Önce planı gösterip onay bekledi mi?",
           "Tüm bilgiler profil.md ile tutuyor mu?",
@@ -593,10 +567,10 @@ window.DECK = {
         "app": "Terminal · Düzeltme",
         "cursor": true,
         "lines": [
-          { "kind": "cmd", "text": "ajan \"secili filtre dugmesi koyu zemin beyaz yazi olsun, yalniz style.css degissin\"" },
-          { "kind": "out", "text": "style.css guncellendi (4 satir)" },
+          { "kind": "cmd", "text": "ajan \"secili filtre dugmesi koyu zemin beyaz yazi olsun, yalniz 3-web-sitesi/style.css degissin\"" },
+          { "kind": "out", "text": "3-web-sitesi/style.css guncellendi (4 satir)" },
           { "kind": "say", "text": "Kontrol: Tumu -> Web -> Veri gecisleri test edildi" },
-          { "kind": "ok", "text": "Degisiklik tamam, diger bolumler korundu." }
+          { "kind": "ok", "text": "Degisiklik tamam, index.html ve filtre korundu." }
         ]
       },
       "notes": "22. Canlı düzeltme: Salondan gelen küçük bir isteği canlıda ajana yaptırıyoruz. 'Yalnız şu dosyadaki şu kısmı değiştir, gerisine dokunma' dediğimizde hem hızlı hem güvenli ilerliyoruz.",
@@ -679,12 +653,12 @@ window.DECK = {
         "messages": [
           {
             "from": "user",
-            "text": "[ekran-goruntusu.png] Bak, sağdaki kart başlığı telefonda kesilmiş. Sadece bunu düzelt.",
+            "text": "[bozuk-kart.png] Kart başlıkları kesiliyor ve sarı etiket üstüne biniyor. 4-gorsel-hata-ornek/bozuk-kart.html dosyasını düzelt.",
             "beat": 0
           },
           {
             "from": "ai",
-            "text": "Görüntüde gördüm: başlık tek satıra zorlanmış. Satır kırmayı açtım, artık kesilmiyor.",
+            "text": "Görüntüde gördüm: etiket mutlak konumlu, başlık da tek satıra zorlanmış. İkisini de düzelttim, mobilde alt alta akıyor.",
             "beat": 1
           }
         ],
@@ -771,8 +745,8 @@ window.DECK = {
       "minutes": 4,
       "data": {
         "goal": "Salondan seçtiğimiz *gerçek bir görevi* 6 kuralımızla canlı çalıştıralım.",
-        "promptTitle": "Salondan gelen görev şablonu",
-        "prompt": "Kaynak: [öğrencinin dosyası veya konusu]. Hedef: [net çıktı]. Yasak: bilmediğini uydurma, önce bana sor. Henüz dosya yazma, önce 4 maddelik planı göster.",
+        "promptTitle": "Canlı Demo 6 · Salondan gelen görev",
+        "prompt": "4-salon-denemesi/ içinde salondan seçilen fikri (GNO hesaplayıcı, Pomodoro veya mini oyun) tek HTML olarak yap. Reklam ve efekt yok. Önce 3 maddelik plan göster.",
         "notice": [
           "Önce planı sundu mu?",
           "Eksik veya belirsiz bir yer varsa sordu mu?",
