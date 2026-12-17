@@ -7,236 +7,212 @@ window.DECK = {
       "data": {
         "day": 2,
         "days": 3,
-        "question": "Bir fikri ajanla sıfırdan çalışan bir işe nasıl çeviririz?",
+        "question": "Bir yapay zekâ ajanını sıradan değil, usta gibi nasıl yönetiriz?",
         "names": "Arda Özhan · Muhammed Emin Efe"
       },
-      "notes": "1. Giriş (1. Yarı · 60 dk): Hoş geldiniz. Dün ajanı tanıdık, dosya ve videodan not çıkardık. Bugün elimizdeki fikri ajanla sıfırdan çalışan bir ürüne çevireceğiz.",
-      "guide": "Dünden aklında en çok ne kaldığını salondan 2 kişiye sorarak açın."
-    },
-    {
-      "type": "bigtype",
-      "topic": "1. Yarı · Dün ve Bugün",
-      "title": "Dün ne yaptık, bugün *ne yapacağız*?",
-      "minutes": 4,
-      "data": {
-        "tiles": [
-          ["Dün", "Ajanı tanıdık, video ve not çıkardık"],
-          ["Bugün", "Sıfırdan canlı site ve araç üreteceğiz"],
-          ["Yarın", "Kendi kalıcı ajan sistemimizi kuracağız"]
-        ]
-      },
-      "notes": "2. Dün ve bugün: Dün temeli attık. Bugün üretiyoruz: tek bir not dosyasından canlı web sitesi çıkaracağız, hata bulup düzelttireceğiz, sonra da kod dışı üretimlere bakacağız.",
-      "guide": "Üç günün akışını 30 saniyede hatırlatın."
+      "notes": "1. Giriş (1. Yarı · 60 dk): Hoş geldiniz. Dün ajanı tanıdık, dosya ve videodan not çıkardık. Bugün asıl meseleye geçiyoruz: aynı ajandan herkes ortalama çıktı alırken, biz nasıl temiz ve güvenilir sonuç alırız? İkinci yarıda da dosya düzenleme, PDF özeti ve canlı web sitesi dâhil farklı işleri bizzat yaptıracağız.",
+      "guide": "Dünden aklında kalan en önemli farkı salondan 2 kişiye sorarak başlayın."
     },
     {
       "type": "illustration",
-      "topic": "1. Yarı · Neler Üretebiliriz?",
-      "title": "Yapay zekâ ajanı ile neler üretebiliriz?",
-      "minutes": 5,
+      "topic": "1. Yarı · Ajanla Neler Yaptırabiliriz?",
+      "title": "Ajanla bilgisayarda neler yaptırabiliriz?",
+      "minutes": 4,
       "data": {
         "panels": [
           {
             "kind": "idea",
-            "caption": "Sadece sohbet değil",
+            "caption": "Tek bir işe sıkışma",
             "lines": [
-              "Aklındaki fikri açılıp kullanılan gerçek dosyaya dökebilirsin."
+              "Ajan sadece kod ya da site aracı değil; bilgisayardaki genel yardımcın."
             ]
           },
           {
             "kind": "program",
-            "caption": "Üretim alanları",
+            "caption": "Gerçek işler",
             "lines": [
-              "Web|Site ve portfolyo",
-              "Araç|Python ve script",
-              "Belge|PDF, tablo, sunum"
+              "Dosya|Klasör ve PDF düzenleme",
+              "Veri|Tablo, özet ve sunum",
+              "Ürün|Web sitesi ve küçük araç"
             ]
           },
           {
             "kind": "tasks",
-            "caption": "Nasıl ilerliyoruz?",
+            "caption": "Ortak yöntem",
             "lines": [
-              "Plan|Önce ne yapılacağını netleştir",
-              "Üret|İlk çalışan sürümü çıkar",
-              "Düzelt|Test edip eksikleri kapat"
+              "Plan|Önce adımları gör",
+              "Üret|Küçük parçalarda ilerle",
+              "Kontrol|Kaynakla ve gözle sına"
             ]
           },
           {
             "kind": "phone",
-            "caption": "Gerçek çıktı",
+            "caption": "Sonuç",
             "lines": [
-              "Çalışan sonuç",
-              "Sadece yazı değil, açılıp kullanılan iş"
+              "Her bölümde işe yarar",
+              "Aynı yönetim mantığı, farklı işler"
             ]
           }
         ]
       },
-      "notes": "3. Neler üretebiliriz?: Sadece yazılımcı işi değil. Kişisel portfolyo, ders için küçük bir hesap aracı, PDF'lerden tablo ya da sunum — hepsi aynı mantıkla üretilir.",
-      "guide": "Farklı bölümlerden öğrencilerin hemen kullanabileceği 2–3 örnek verin.",
+      "notes": "2. Ajanla neler yaptırabiliriz?: Bugün tek bir konuya sıkışmıyoruz. Dosya temizleme, PDF tarama, tablo çıkarma, küçük araç ve web sitesi — hepsinde aynı ajan yönetme mantığı çalışır.",
+      "guide": "Kod yazmayan bölümlerin de aynı yöntemle iş çıkaracağını vurgulayın.",
       "caps": [
-        "Site, küçük araç, veri tablosu ya da sunum: hepsi aynı ajan mantığıyla üretilir."
+        "İş değişir ama ajanı yönetme disiplini hepsinde aynıdır."
       ],
       "capAt": [0]
     },
     {
       "type": "compare",
-      "topic": "1. Yarı · Site mi Küçük Araç mı?",
-      "title": "Tek sayfalık site ile küçük araç farkı",
+      "topic": "1. Yarı · Farkı Kim Yaratır?",
+      "title": "Aynı ajandan biri harika, biri kötü sonucu neden alır?",
       "minutes": 4,
       "data": {
         "left": {
-          "label": "Tek sayfalık web sitesi",
+          "label": "Rastgele kullanan",
           "items": [
-            "Tarayıcıda açılır, linkle herkese paylaşılır.",
-            "Portfolyo, etkinlik duyurusu, proje vitrini.",
-            "HTML, CSS ve küçük bir JavaScript yeter."
+            "Tek satır genel istek yazar, hemen sonuç bekler.",
+            "Kaynak dosya vermez, ajan tahmin eder.",
+            "Hata çıkınca 'olmamış, tekrar yap' der."
           ]
         },
         "right": {
-          "label": "Küçük araç / script",
+          "label": "Bilinçli yöneten",
           "items": [
-            "Kendi bilgisayarında tekrarlayan işi hızlandırır.",
-            "Dosya isimlendirme, PDF bölme, Excel temizleme.",
-            "Tek komutla çalışır, saatler kazandırır."
+            "Önce plan ister, kapsamı baştan çizer.",
+            "Gerçek dosyayı verir, yasaklarını söyler.",
+            "Küçük adımlarla ilerler, hatayı net tarif eder."
           ],
           "focus": [0, 1, 2]
         },
-        "verdict": "Paylaşacaksan web sayfası, iş hızlandıracaksan küçük script yaptır."
+        "verdict": "Farkı yaratan araç değil, ajanı yönetme şeklindir."
       },
-      "notes": "4. Site mi araç mı?: İkisini ayıralım. Başkasına göstereceğin işler için web sayfası, kendi işini hızlandırmak için küçük bir Python/JS scripti yaptırmak çok pratik.",
-      "guide": "Salondan 'bilgisayarda sürekli tekrarladığınız sıkıcı bir iş var mı?' diye sorun.",
+      "notes": "3. Farkı kim yaratır?: İki kişi aynı bilgisayarda aynı modeli açar; biri 10 dakikada temiz iş çıkarır, diğeri 1 saat boğuşup kapatır. Aradaki fark model değil, yönetim alışkanlığıdır.",
+      "guide": "Bugünkü 1. yarının tamamen sağ sütundaki alışkanlıkları kurmak olduğunu söyleyin.",
       "caps": [
-        "Başkasına göstermek için web sayfası, kendini hızlandırmak için küçük script."
+        "Aynı araçla farklı sonuç almanın sebebi: yönlendirme kalitesi."
       ],
       "capAt": [0]
     },
     {
       "type": "chat",
       "topic": "1. Yarı · Hemen Yap Tuzağı",
-      "title": "Hemen 'yap' demek neden kötü sonuç verir?",
+      "title": "Hemen 'yap' demek neden patlıyor?",
       "minutes": 4,
       "data": {
-        "app": "Sohbet / Ajan",
+        "app": "Ajan",
         "messages": [
           {
             "from": "user",
-            "text": "Bana güzel ve modern bir portfolyo sitesi yap, her şeyi sen ayarla.",
+            "text": "Şu proje klasörünü toparla, raporu yaz ve güzel bir sayfa çıkar.",
             "beat": 0
           },
           {
             "from": "ai",
-            "text": "Hazır! İçine 6 sahte proje, çalışmayan iletişim formu, sahte yorum ve mor gradyan ekledim.",
+            "text": "Tamam! 12 dosyayı değiştirdim, 3 yeni klasör açtım, içine sahte veriler ve iletişim formu ekledim.",
             "beat": 1
           }
         ],
-        "note": "Sen yön vermezsen ajan *boşlukları kafasına göre* doldurur."
+        "note": "Sen sınır çizmezsen ajan *boşlukları kafasına göre* doldurur."
       },
-      "notes": "5. Hemen 'yap' tuzağı: Tek satır yazıp 'sen hallet' dediğinde ajan internetteki en klişe şablonu döker. İçine hiç yapmadığın projeler ve çalışmayan formlar doldurur.",
-      "guide": "Salona 'AI'dan isteyip de içi sahte bilgi dolu site gören oldu mu?' diye sorun."
-    },
-    {
-      "type": "checklist",
-      "topic": "1. Yarı · Ajanın Kendi Başına Ekledikleri",
-      "title": "Söylemezsen ajanın doldurduğu 3 şey",
-      "minutes": 4,
-      "data": {
-        "items": [
-          {
-            "text": "Sahte proje, uydurma istatistik ('50+ mutlu müşteri') ve boş linkler.",
-            "state": "warn",
-            "tag": "Uydurma"
-          },
-          {
-            "text": "Arkasında sunucu olmadığı için çalışmayan iletişim ve kayıt formları.",
-            "state": "warn",
-            "tag": "Bozuk form"
-          },
-          {
-            "text": "Her yerde aynı duran mor gradyan, ağır gölge ve gereksiz animasyon.",
-            "state": "warn",
-            "tag": "Klişe"
-          }
-        ]
-      },
-      "notes": "6. Ajanın kendi başına ekledikleri: Bu 3 şey neredeyse her ilk denemede karşına çıkar. Bunları baştan bildiğin için ilk komutta tek cümleyle engelleyebilirsin.",
-      "guide": "Çalışmayan iletişim formunun gerçek bir staj başvurusunda ne kadar amatör duracağını vurgulayın.",
-      "caps": [
-        "Ajanın sık yaptığı 3 hatayı bilirsen daha ilk komutta önüne geçersin."
-      ],
-      "capAt": [0]
+      "notes": "4. Hemen 'yap' tuzağı: Ajan hızlı çalışır ama ne istemediğini söylemezsen kendi varsayımlarını uygular. Yanlış yönde 500 satır üretildikten sonra toparlamak çok daha zordur.",
+      "guide": "Salona 'Ajanın sizin istemediğiniz şeyleri kendi başına eklediği oldu mu?' diye sorun."
     },
     {
       "type": "bigtype",
-      "topic": "1. Yarı · Önce Plan Yaptırmak",
-      "title": "Önce *plan*, sonra üretim.",
+      "topic": "1. Yarı · 1. Kural: Önce Plan",
+      "title": "Önce *plan* yaptır, sonra uygula.",
       "minutes": 4,
       "data": {
         "tiles": [
           ["1", "Dosyaları okusun"],
-          ["2", "Planı sana göstersin"],
+          ["2", "Planı 5 maddede yazsın"],
           ["3", "Onaylayınca başlasın"]
         ]
       },
-      "notes": "7. Önce plan yaptırmak: En kritik kural budur. Ajana 'henüz dosya yazma, önce ne yapacağını 5 maddede anlat' de. Yanlış anladıysa başlamadan 10 saniyede düzeltirsin.",
+      "notes": "5. Önce plan yaptır: Altın alışkanlık budur. 'Henüz dosya yazma, önce ne yapacağını anlat' dediğinde yanlış anladığı yeri 10 saniyede düzeltirsin.",
       "guide": "30 saniye plan okumanın 30 dakika hata ayıklamaktan kolay olduğunu vurgulayın."
     },
     {
       "type": "compare",
-      "topic": "1. Yarı · Net İstek Yazmak",
-      "title": "Belirsiz istek ile net istek farkı",
+      "topic": "1. Yarı · 2. Kural: Kaynak ve Bağlam",
+      "title": "Kaynak dosya ver: bağlam yoksa ajan tahmin eder",
       "minutes": 4,
       "data": {
         "left": {
-          "label": "Belirsiz istek",
+          "label": "Bağlamsız istek",
           "items": [
-            "Güzel bir site yap.",
-            "Modern ve şık görünsün.",
-            "Gerekli her şeyi koy."
+            "Bitirme projem için sunum özeti yaz.",
+            "Ders notlarımdan çalışma planı çıkar."
           ]
         },
         "right": {
-          "label": "Net istek",
+          "label": "Kaynaklı istek",
           "items": [
-            "Hedef: Staj başvuruma bakan kişi.",
-            "Kaynak: Yalnız profil.md içindeki 3 proje.",
-            "Özellik: 'Tümü / Web / Veri' filtresi çalışsın."
+            "rapor.pdf ve notlar/ klasörünü oku.",
+            "Yalnız bu dosyalardaki verilerle 1 sayfa özet çıkar.",
+            "Dosyada olmayan sayı veya kaynak ekleme."
           ],
           "focus": [0, 1, 2]
         },
-        "verdict": "Kime yapıldığını, kaynağı ve özelliği söyle; işin yarısı biter."
+        "verdict": "Gerçek kaynağını verdiğinde uydurma riski dibe iner."
       },
-      "notes": "8. Net istek yazmak: Uzun paragraf yazmak gerekmiyor. Kimin göreceğini, veriyi nereden alacağını ve hangi özelliğin çalışacağını 3 sade cümlede yazmak yeter.",
-      "guide": "Sağdaki 3 cümlenin kısalığına ve netliğine dikkat çekin.",
+      "notes": "6. Kaynak dosya ver: Ajan senin aklındakini okuyamaz. Elindeki PDF'i, notu ya da tabloyu gösterdiğinde tahmin etmek zorunda kalmaz.",
+      "guide": "Bağlamın 'ajanın gözünün önüne koyduğun gerçek dosyalar' olduğunu sade dille anlatın.",
       "caps": [
-        "3 sade cümle: kim görecek, veriyi nereden alacak, ne çalışacak?"
+        "Ajan tahmin etmesin istiyorsan gerçek kaynak dosyanı önüne koy."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "quiz",
+      "topic": "1. Yarı · 3. Kural: Denenebilir Hedef",
+      "title": "Hangi cümle gerçekten denenebilir?",
+      "minutes": 4,
+      "data": {
+        "question": "Ajana görev verirken hangisi daha net ve denenebilir bir hedeftir?",
+        "options": [
+          "Çok profesyonel ve modern bir özet olsun.",
+          "Etkileyici ve akıcı bir tablo hazırla.",
+          "5 makalenin yazar, yıl ve ana bulgusunu 4 sütunlu tabloya yaz; eksik varsa 'belirsiz' de.",
+          "Güzel bir şeyler çıkar."
+        ],
+        "answer": 2,
+        "why": "C seçeneği açık bir ölçüt verir; çıktı geldiğinde doğru mu eksik mi saniyede kontrol edebilirsin."
+      },
+      "notes": "7. Sıfat değil denenebilir hedef: 'Güzel, modern, profesyonel' herkes için farklıdır. Ama '4 sütunlu tablo, eksikse belirsiz yaz' dediğinde sonuç nesnel olarak ölçülebilir.",
+      "guide": "Oylamayı yapıp 'sıfat yerine ölçülebilir kriter yaz' kuralını sabitleyin.",
+      "caps": [
+        "Sıfat ('güzel, modern') yerine kontrol edebileceğin net hedef yaz."
       ],
       "capAt": [0]
     },
     {
       "type": "checklist",
-      "topic": "1. Yarı · Yasak Listesi",
+      "topic": "1. Yarı · 4. Kural: Yasak Listesi",
       "title": "Ne istemediğini baştan söyle",
       "minutes": 4,
       "data": {
         "items": [
           {
-            "text": "Kayıt formu, iletişim formu ve sahte yorum kutusu ekleme.",
-            "state": "warn",
-            "tag": "Form yok"
-          },
-          {
-            "text": "profil.md dosyasında olmayan proje, sayı veya link uydurma.",
+            "text": "Kaynak dosyada olmayan bilgi, link veya istatistik uydurma.",
             "state": "warn",
             "tag": "Uydurma yok"
           },
           {
-            "text": "Onayım olmadan harici kütüphane kurma veya yayınlama.",
+            "text": "İstemediğim ekstra özellik (form, gereksiz dosya, ağır efekt) ekleme.",
             "state": "warn",
-            "tag": "Kontrol"
+            "tag": "Fazlalık yok"
+          },
+          {
+            "text": "Ham kaynak dosyaların üzerine yazma; çıktıyı ayrı dosya kaydet.",
+            "state": "warn",
+            "tag": "Kaynak koru"
           }
         ]
       },
-      "notes": "9. Yasak listesi: Ajanlar fazla fazla eklemeyi sever. Ne istemediğini 2–3 maddede baştan yazdığında sayfa hem sade hem hatasız çıkar.",
-      "guide": "'Ne istemiyorum?' sorusunun çıktıyı yarı yarıya temizlediğini vurgulayın.",
+      "notes": "8. Yasak listesi: Ajanlar fazla fazla eklemeyi sever. 2–3 satırlık kısa bir yasak listesi yazdığında hem sade hem güvenli çıktı alırsın.",
+      "guide": "Özellikle ham dosyanın üzerine ezerek yazmama alışkanlığını vurgulayın.",
       "caps": [
         "Ne istediğin kadar ne istemediğini de söylemek işi tertemiz tutar."
       ],
@@ -244,153 +220,189 @@ window.DECK = {
     },
     {
       "type": "chat",
-      "topic": "1. Yarı · Bilmediğini Sorsun",
-      "title": "Eksik bilgi varsa tahmin etmesin, bana sorsun",
+      "topic": "1. Yarı · 5. Kural: Bilmediğini Sorsun",
+      "title": "Bilmediği yerde uydurmasın, bana sorsun",
       "minutes": 4,
       "data": {
-        "app": "IDE Ajanı",
+        "app": "Ajan",
         "messages": [
           {
             "from": "user",
-            "text": "profil.md'den plan çıkar. Eksik bir bilgi görürsen tahmin etme, önce bana sor.",
+            "text": "makaleler/ klasöründen özet tablo çıkar. Eksik veya çelişkili bir yer görürsen tahmin etme, önce bana sor.",
             "beat": 0
           },
           {
             "from": "ai",
-            "text": "profil.md'de 3 proje var ama GitHub linkleri yok. Link düğmelerini gizleyeyim mi, yoksa linkleri verir misin?",
+            "text": "2. makalede yayın yılı yazmıyor, 4. makalede iki farklı örneklem sayısı var. Hangisini esas alayım?",
             "beat": 1
           }
         ],
         "note": "Tek bir cümle uydurmayı keser: *bilmediğini tahmin etme, bana sor*."
       },
-      "notes": "10. Bilmediğini sorsun: Bu tek cümle ajanın davranışını tamamen değiştirir. Boşluğu uydurmak yerine durup sana sorar.",
-      "guide": "Bu cümleyi her ciddi işin sonuna eklemeyi alışkanlık yapmalarını önerin."
+      "notes": "9. Bilmediğini sorsun: Ajanlar varsayılan olarak boşlukları sessizce doldurur. Bu tek cümleyi eklediğinde durup sana sorar ve yanlış karar almasını engellersin.",
+      "guide": "Bu cümlenin neredeyse her ajan görevinde işe yaradığını hatırlatın."
     },
     {
-      "type": "quiz",
-      "topic": "1. Yarı · Ölçülebilir İstek",
-      "title": "Hangi cümle gerçekten denenebilir?",
+      "type": "compare",
+      "topic": "1. Yarı · 6. Kural: Küçük Adımlar",
+      "title": "Büyük işi tek seferde değil, küçük adımlarla ver",
       "minutes": 4,
       "data": {
-        "question": "Proje filtresi için ajana hangisini yazmak en doğrusudur?",
-        "options": [
-          "Filtre çok modern görünsün.",
-          "Kullanıcı deneyimi akıcı olsun.",
-          "'Web' seçilince yalnız Web projeleri kalsın; 'Tümü' hepsini göstersin.",
-          "Düğmeler şık dursun."
-        ],
-        "answer": 2,
-        "why": "C seçeneğini tarayıcıda tıklayıp çalıştı ya da çalışmadı diye net biçimde deneyebilirsin."
+        "left": {
+          "label": "Tek seferde dev komut",
+          "items": [
+            "Hem araştır, hem kodu yaz, hem tasarımı yap, hem raporu bitir.",
+            "Bir yerde hata çıkınca her şey birbirine girer.",
+            "Neresi bozuk bulmak saatler alır."
+          ]
+        },
+        "right": {
+          "label": "3 küçük adım",
+          "items": [
+            "Adım 1: Veriyi oku ve özetle → kontrol et.",
+            "Adım 2: İlk çalışan yapıyı kur → kontrol et.",
+            "Adım 3: Görünümü veya ayrıntıyı düzelt → bitir."
+          ],
+          "focus": [0, 1, 2]
+        },
+        "verdict": "Küçük adım = hızlı kontrol, sıfır karmaşa."
       },
-      "notes": "11. Ölçülebilir istek: 'Güzel olsun' dediğinde herkesin aklında başka bir şey vardır. Ama 'Web seçilince 2 proje kalsın' dediğinde hem ajan hem sen sonucu saniyede test edebilirsin.",
-      "guide": "El kaldırtarak oylama yapın; 'sıfat yerine davranış yaz' kuralını vurgulayın.",
+      "notes": "10. Küçük adımlar: Ajan ne kadar güçlü olursa olsun, dev bir işi tek paragrafta yıkmak hata oranını büyütür. 3 küçük adıma böldüğünde her adımı 20 saniyede kontrol edersin.",
+      "guide": "Her adımın sonunda kısa kontrol yapmanın toplam süreyi nasıl kısalttığını anlatın.",
       "caps": [
-        "Sıfat ('güzel, modern') yerine denenebilir davranış yaz."
+        "Büyük işi parçalara böl; her parçayı görüp onaylayarak ilerle."
       ],
       "capAt": [0]
     },
     {
+      "type": "bigtype",
+      "topic": "1. Yarı · Bağlam Şişmesi",
+      "title": "Sohbet uzayınca ajan neden *dağılır*?",
+      "minutes": 4,
+      "data": {
+        "tiles": [
+          ["Hafıza dolar", "Eski mesajlar ve loglar pencereyi şişirir"],
+          ["Kurallar unutulur", "Baştaki talimatlar geride kalır"],
+          ["Hata tekrarlar", "Aynı yanlışa dönüp durmaya başlar"]
+        ]
+      },
+      "notes": "11. Bağlam şişmesi: Aynı sohbette 40 mesaj boyunca uğraştığında ajanın kalitesi gözle görülür şekilde düşer. Çünkü pencere eski denemeler ve hatalı çıktılarla dolar.",
+      "guide": "Salona 'Uzun sohbette ajanın başta anlaştığınız şeyi unuttuğu oldu mu?' diye sorun."
+    },
+    {
       "type": "compare",
-      "topic": "1. Yarı · Şablon Görüntüyü Kırmak",
-      "title": "Yapay zekâ şablon görüntüsü ile temiz tasarım",
+      "topic": "1. Yarı · Oturum Yönetimi",
+      "title": "Aynı sohbette kalmak mı, temiz oturum mu?",
       "minutes": 4,
       "data": {
         "left": {
-          "label": "Belli olan AI şablonu",
+          "label": "Aynı sohbette kal",
           "items": [
-            "Aynı mor gradyan, ağır kart gölgeleri, her yerde emoji.",
-            "Abartılı sloganlar ve gereksiz rozetler.",
-            "Telefonda taşan, sıkışık düzen."
+            "Aynı dosya üzerinde küçük düzeltme yaparken.",
+            "Az önce çıkan sonuca 1–2 ince ayar eklerken."
           ]
         },
         "right": {
-          "label": "Temiz ve özgün iş",
+          "label": "Temiz yeni oturum aç",
           "items": [
-            "Sade 2–3 renk, net yazı boyutu, ferah boşluk.",
-            "Yalnız gerçek projeler ve dürüst dil.",
-            "Hem bilgisayarda hem telefonda rahat okuma."
+            "Bambaşka bir göreve geçerken.",
+            "Ajan aynı hatada 2–3 kez takılıp kaldıysa.",
+            "Sohbet çok uzayıp eski kuralları unutmaya başladıysa."
           ],
           "focus": [0, 1, 2]
         },
-        "verdict": "Yönü sen vermezsen ajan internetteki ortalamayı kopyalar."
+        "verdict": "Ajan takıldığında aynı sohbette tartışma; temiz oturum aç ve net özet ver."
       },
-      "notes": "12. Şablon görüntüyü kırmak: Bugün herkes yapay zekâyla site çıkarabiliyor. Fark yaratan şey ilk çıkan şablonu kabul etmeyip sade, gerçek ve temiz hâle getirmektir.",
-      "guide": "Klişe AI sitelerinin neden ilk bakışta anlaşıldığını kısaca konuşun.",
+      "notes": "12. Temiz oturum açmak: Çoğu kişi ajan takılınca aynı sohbette 10 mesaj daha kavga eder. Oysa yeni temiz bir oturum açıp 'durum şu, yalnız şu hatayı çöz' demek 10 kat hızlı çözer.",
+      "guide": "Ajanla uzun uzun tartışmak yerine taze oturuma geçmenin pratik çözüm olduğunu vurgulayın.",
       "caps": [
-        "İlk çıkan şablonu olduğu gibi alma; sade yön verip kendi işine çevir."
+        "Aynı hatada 2 kez takılırsan tartışma; temiz oturum açıp net özet ver."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "chat",
+      "topic": "1. Yarı · 3 Parçalı Hata Tarifi",
+      "title": "Ajan hata yaptığında nasıl söylenir?",
+      "minutes": 4,
+      "data": {
+        "app": "Ajan · Hata Bildirimi",
+        "messages": [
+          {
+            "from": "user",
+            "text": "Klasördeki PDF özetini çalıştırdım. Beklediğim: 5 makalenin tablosu. Olan: 3. makale atlanmış. Yalnız 3. makaleyi ekle, diğerlerine dokunma.",
+            "beat": 0
+          },
+          {
+            "from": "ai",
+            "text": "3. makalenin dosya adında boşluk olduğu için atlanmıştı. Düzelttim ve yalnız o satırı ekledim.",
+            "beat": 1
+          }
+        ],
+        "note": "'Olmamış' deme; *ne yaptım, ne bekledim, ne oldu* diye 3 parçada yaz."
+      },
+      "notes": "13. 3 parçalı hata tarifi: İster PDF özeti, ister script, ister web sitesi olsun — hatayı bu 3 parçayla tarif ettiğinde ajan direkt sebebini bulur ve çalışan yerlere dokunmaz.",
+      "guide": "Ne yaptım / ne bekledim / ne oldu kalıbını 1 kez daha tekrarlatın."
+    },
+    {
+      "type": "checklist",
+      "topic": "1. Yarı · İzin ve Onay Sınırları",
+      "title": "Hangi işte otomatik izin, hangi işte onay?",
+      "minutes": 4,
+      "data": {
+        "items": [
+          {
+            "text": "Okuma ve inceleme: Proje klasörünü taramak güvenlidir.",
+            "state": "ok",
+            "tag": "Otomatik"
+          },
+          {
+            "text": "Yeni taslak yazma: Ayrı dosya açıp göstermek kolayca geri alınır.",
+            "state": "ok",
+            "tag": "Güvenli"
+          },
+          {
+            "text": "Silme, mail/mesaj atma ve internette yayınlama: Mutlaka senin onayınla.",
+            "state": "warn",
+            "tag": "Onay şart"
+          }
+        ]
+      },
+      "notes": "14. İzin sınırları: Geri alınabilen işlerde ajana hız kazandır, geri dönüşü zor işlerde (dosya silme, gönderme, yayınlama) her zaman onay kapısı koy.",
+      "guide": "Geri alınabilir iş vs. geri alınamaz iş ayrımını netleştirin.",
+      "caps": [
+        "Okuma ve taslak serbest; silme, gönderme ve yayınlama her zaman onaylı."
       ],
       "capAt": [0]
     },
     {
       "type": "checklist",
-      "topic": "1. Yarı · Tasarımı Temiz Tutmak",
-      "title": "Şablon görüntüyü kıran 3 basit kural",
-      "minutes": 4,
+      "topic": "1. Yarı · 1. Yarı Özeti",
+      "title": "İyi ajan kullanıcısının 6 alışkanlığı",
+      "minutes": 5,
       "data": {
         "items": [
           {
-            "text": "Gradyan, ağır gölge ve gereksiz emoji kullanma de.",
+            "text": "Önce plan ister, gerçek kaynak dosyasını verir.",
             "state": "ok",
-            "tag": "Sade stil"
+            "tag": "1–2"
           },
           {
-            "text": "Kendi renklerini (ör. beyaz zemin, koyu yazı, tek vurgu rengi) söyle.",
+            "text": "Denenebilir hedef, yasak listesi ve 'bilmediğini sor' kuralı yazar.",
             "state": "ok",
-            "tag": "Renk"
+            "tag": "3–4"
           },
           {
-            "text": "Beğendiğin bir sitenin ekran görüntüsünü referans olarak göster.",
+            "text": "Küçük adımlarla ilerler; sohbet şişerse temiz oturum açar.",
             "state": "ok",
-            "tag": "Referans"
+            "tag": "5–6"
           }
         ]
       },
-      "notes": "13. Tasarımı temiz tutmak: Tasarımcı olman gerekmiyor. 'Gradyan ve gölge olmasın, beyaz zemin + tek vurgu rengi olsun' demek bile görünümü bambaşka bir seviyeye taşır.",
-      "guide": "Ekran görüntüsü vererek tasarım yönü göstermenin çok pratik olduğunu hatırlatın.",
+      "notes": "15. 1. Yarı kapanış: İlk 60 dakikada ajanı yönetmenin 6 temel kuralını bitirdik. Aradan sonra bunların hepsini 3 farklı gerçek işte canlı uygulayacağız: dosya düzenleme, PDF tablosu ve sıfırdan web sitesi.",
+      "guide": "İlk yarıyı toparlayıp 10 dakikalık araya çıkın.",
       "caps": [
-        "Sade renk + yasak efekti + 1 ekran görüntüsü = profesyonel görünüm."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "folder",
-      "topic": "1. Yarı · Tek Kaynakla Başlamak",
-      "title": "Başlamadan önce elimizde ne var?",
-      "minutes": 4,
-      "data": {
-        "folder": "2-gun-proje-vitrini",
-        "caption": "Klasörde şimdilik sadece tek bir gerçek veri dosyası var",
-        "cursor": true,
-        "files": [
-          { "name": "profil.md", "note": "Ad, bölüm, 3 gerçek proje ve kategoriler" }
-        ]
-      },
-      "notes": "14. Tek kaynakla başlamak: Boş bir klasöre sadece profil.md koyduk. Ajan bütün siteyi bu tek dosyadan besleyecek; kafasından tek kelime eklemeyecek.",
-      "guide": "profil.md dosyasının sade içeriğini 20 saniyede gösterin.",
-      "caps": [
-        "İyi bir ürün, temiz bir tek kaynak dosyasıyla başlar."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "terminal",
-      "topic": "1. Yarı · Planı Onaylamak",
-      "title": "Dosya yazdırmadan önce planı görüp onaylamak",
-      "minutes": 4,
-      "data": {
-        "app": "Terminal · Ajan",
-        "cursor": true,
-        "lines": [
-          { "kind": "cmd", "text": "ajan \"profil.md oku, tek sayfa portfolyo plani cikar, henuz yazma\"" },
-          { "kind": "out", "text": "profil.md okundu: 3 proje (2 Web, 1 Veri)" },
-          { "kind": "say", "text": "Plan: index.html + style.css · ustte ozet · altta filtreli 3 kart" },
-          { "kind": "ok", "text": "GitHub linki yok, gizleyeyim mi? Onaylarsan basliyorum." }
-        ]
-      },
-      "notes": "15. Planı onaylamak (1. Yarı kapanış): İşte tam burada duruyoruz. Ajan kaynağı okudu, eksiği sordu, planı sundu. Aradan sonra onayı verip canlı siteyi birlikte üreteceğiz.",
-      "guide": "İlk 60 dakikayı özetleyip 10 dakikalık araya çıkın.",
-      "caps": [
-        "Planı onayladıktan sonra üretime geçmek bütün sürprizleri önler."
+        "Bu 6 alışkanlık her ajan ve her iş türünde anında fark yaratır."
       ],
       "capAt": [0]
     },
@@ -400,299 +412,39 @@ window.DECK = {
       "minutes": 10,
       "data": {
         "minutes": 10,
-        "back": "Dönüşte canlı web sitesi üretimi, hata düzeltme ve kod dışı örnekler."
+        "back": "Dönüşte farklı gerçek işlerde canlı ajan demoları (dosya, PDF, web sitesi) ve atölye."
       },
-      "minutes": 10,
-      "notes": "10 dakika ara. Dönüşte Canli-Demolar/2-gun-proje-vitrini klasörüyle canlı üretime geçeceğiz.",
-      "guide": "Demo klasörünü ve ajan oturumunu hazır tutun."
-    },
-    {
-      "type": "demo",
-      "topic": "2. Yarı · Canlı Web Sitesi",
-      "title": "Tek bir .md dosyasından web sitesi yaptıralım",
-      "minutes": 8,
-      "data": {
-        "goal": "Sadece *profil.md* dosyasından çalışan, filtrelenebilir web sitesi ürettirelim.",
-        "promptTitle": "Ajana verdiğimiz komut",
-        "prompt": "Yalnız profil.md verisiyle Türkçe tek sayfa portfolyo yap. Üstte ad, bölüm ve kısa özet; altta 3 proje kartı ve çalışan kategori filtresi ('Tümü', 'Web', 'Veri') olsun. Sahte proje, form ve klişe gradyan olmasın. index.html ve style.css yaz.",
-        "notice": [
-          "Tüm bilgiler profil.md ile birebir tutuyor mu?",
-          "Kategori filtresi gerçekten çalışıyor mu?",
-          "Tasarım sade ve okunabilir mi?"
-        ],
-        "fallback": "Hazır örnek siteyi açıp kodunu ve görünümünü birlikte inceleyelim."
-      },
-      "notes": "17. Canlı web sitesi (2. Yarı · 60 dk): Şimdi canlı başlıyoruz. Komutu verip ajanın dosyaları yazışını birlikte izleyeceğiz, sonra hemen tarayıcıda açacağız.",
-      "guide": "Canlı ajanla çalıştırın; takılırsa 'Örnek siteyi aç' bağlantısından assets/demo/index.html ile devam edin.",
-      "caps": [
-        "Tek bir temiz Markdown notundan dakikalar içinde çalışan site çıkar."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "editor",
-      "topic": "2. Yarı · Dosyalar Ne İşe Yarıyor?",
-      "title": "profil.md, index.html ve style.css ne yapar?",
-      "minutes": 4,
-      "data": {
-        "app": "VS Code",
-        "cursor": true,
-        "from": "profil.md",
-        "open": "index.html",
-        "panel": "3 Dosya Mantığı",
-        "files": [
-          { "name": "profil.md" },
-          { "name": "index.html", "isNew": true },
-          { "name": "style.css", "isNew": true }
-        ],
-        "fromContent": [
-          "# Deniz Kaya · Proje Vitrini",
-          "1. Kampüs Yemek Analizi (Veri)",
-          "2. Topluluk Etkinlik Vitrini (Web)",
-          "3. Ders Notu Arama Aracı (Web)"
-        ],
-        "content": [
-          "<header>Deniz Kaya · Proje Vitrini</header>",
-          "<nav>Tümü | Web | Veri</nav>",
-          "<section class='grid'>3 proje kartı</section>",
-          "<script>kategori filtresi</script>"
-        ],
-        "agentSteps": [
-          "profil.md: gerçek verilerimiz",
-          "index.html: sayfanın içeriği",
-          "style.css: renk ve görünüm"
-        ]
-      },
-      "notes": "18. Dosyalar ne işe yarıyor?: Kod bilmesen bile bu 3 dosya ayrımını bilmek ajanı yönetmeni çok kolaylaştırır. Yazı değişecekse profil.md, renk veya boyut değişecekse style.css güncellenir.",
-      "guide": "'Yazı boyutunu büyütmek istesek hangi dosyayı değiştiririz?' diye sınıfa sorun.",
-      "caps": [
-        "Veri, içerik ve görünüm ayrı durduğunda siteyi değiştirmek çok kolaylaşır."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "checklist",
-      "topic": "2. Yarı · İlk Bakış Kontrolü",
-      "title": "Site açılınca ilk bakacağın 3 şey",
-      "minutes": 4,
-      "data": {
-        "items": [
-          {
-            "text": "Proje adları ve açıklamalar profil.md ile birebir aynı mı?",
-            "state": "warn",
-            "tag": "Veri"
-          },
-          {
-            "text": "Tüm düğmeler ('Tümü', 'Web', 'Veri') tıklandığında doğru çalışıyor mu?",
-            "state": "warn",
-            "tag": "İşlev"
-          },
-          {
-            "text": "Yazılar rahat okunuyor mu, ekrandan taşan bir yer var mı?",
-            "state": "warn",
-            "tag": "Görünüm"
-          }
-        ]
-      },
-      "notes": "19. İlk bakış kontrolü: Ajan 'site hazır' dediğinde hemen paylaşmıyoruz. Tarayıcıda açıp bu 3 şeye 30 saniyede bakıyoruz.",
-      "guide": "Canlı çıkan siteyi bu 3 maddeye göre sınıfla birlikte puanlayın.",
-      "caps": [
-        "Ajan 'bitti' dediğinde iş bitmez; 30 saniyede veri, işlev ve görünüme bak."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "compare",
-      "topic": "2. Yarı · İlk Sürüm vs. Hedef",
-      "title": "Ajanın ilk çıktısı neden sadece taslaktır?",
-      "minutes": 4,
-      "data": {
-        "left": {
-          "label": "İlk çıkan sürüm",
-          "items": [
-            "İşin %80'ini saniyeler içinde kurar.",
-            "Küçük hizalama veya filtre hataları olabilir.",
-            "Henüz senin tam istediğin tonda değildir."
-          ]
-        },
-        "right": {
-          "label": "1–2 düzeltme sonrası",
-          "items": [
-            "Hatalar nokta atışı temizlenir.",
-            "Görünüm ve boşluklar tam oturur.",
-            "Gerçekten paylaşabileceğin ürüne dönüşür."
-          ],
-          "focus": [0, 1, 2]
-        },
-        "verdict": "Kaliteli iş tek komutta değil, 1–2 temiz düzeltme turunda çıkar."
-      },
-      "notes": "20. İlk sürüm taslaktır: İlk çıktıda ufak bir hata görünce 'bu ajan işe yaramıyor' demek yanlış. İlk sürüm sadece hızlı bir taslaktır; asıl kalite sonraki 1–2 kısa düzeltmede gelir.",
-      "guide": "Tek seferde kusursuz sonuç beklemenin neden gerçekçi olmadığını anlatın.",
-      "caps": [
-        "İlk sürüm hızlı taslaktır; gerçek kalite 1–2 hedefli düzeltmede gelir."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "chat",
-      "topic": "2. Yarı · Hatayı Anlatmak",
-      "title": "Hatayı ajana nasıl anlatıp düzelttiririz?",
-      "minutes": 4,
-      "data": {
-        "app": "Ajan · Hata Düzeltme",
-        "messages": [
-          {
-            "from": "user",
-            "text": "'Web' düğmesine bastım. Beklediğim: 2 Web projesi kalsın. Olan: tüm kartlar kayboldu. Yalnız filtre kısmını düzelt.",
-            "beat": 0
-          },
-          {
-            "from": "ai",
-            "text": "Buldum: düğme 'Web', kart etiketi 'web' olduğu için eşleşmiyordu. Düzelttim, başka yere dokunmadım.",
-            "beat": 1
-          }
-        ],
-        "note": "3 şeyi söyle: *ne yaptım, ne bekledim, ne oldu*."
-      },
-      "notes": "21. Hatayı anlatmak: Bu 3 parçalı kalıbı her yerde kullanabilirsin. Ajan tam olarak nereye bakacağını anlar ve çalışan diğer yerlere dokunmaz.",
-      "guide": "3 parçalı hata tarifini (ne yaptım / ne bekledim / ne oldu) tekrarlayın."
-    },
-    {
-      "type": "compare",
-      "topic": "2. Yarı · Kötü vs. İyi Hata Tarifi",
-      "title": "'Bozuk olmuş' yerine nokta atışı düzeltme",
-      "minutes": 4,
-      "data": {
-        "left": {
-          "label": "Zayıf geri bildirim",
-          "items": [
-            "Bu olmamış, baştan yap.",
-            "Filtre çalışmıyor, düzelt.",
-            "Tasarım içime sinmedi."
-          ]
-        },
-        "right": {
-          "label": "Nokta atışı geri bildirim",
-          "items": [
-            "Aktif filtre düğmesi koyu zemin, beyaz yazı olsun.",
-            "Yalnız style.css dosyasını değiştir.",
-            "index.html ve filtre koduna dokunma."
-          ],
-          "focus": [0, 1, 2]
-        },
-        "verdict": "Dar ve net düzeltme, sağlam yerleri korur."
-      },
-      "notes": "22. Kötü vs. iyi hata tarifi: 'Baştan yap' dersen ajan beğendiğin yerleri de bozar. 'Yalnız şu dosyadaki şu kısmı değiştir' dediğinde iş 10 saniyede tertemiz biter.",
-      "guide": "İki taraf arasındaki hız ve güven farkını gösterin.",
-      "caps": [
-        "Çalışan yerleri korumak için düzeltmeyi dar tut."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "terminal",
-      "topic": "2. Yarı · Canlı Düzeltme ve Özellik",
-      "title": "Canlı tasarım ve özellik ekleme",
-      "minutes": 5,
-      "data": {
-        "app": "Terminal · Canlı İyileştirme",
-        "cursor": true,
-        "lines": [
-          { "kind": "cmd", "text": "ajan \"secili filtre dugmesi koyu zemin beyaz yazi olsun, yalniz style.css degissin\"" },
-          { "kind": "out", "text": "style.css guncellendi (4 satir)" },
-          { "kind": "say", "text": "Kontrol: Tumu -> Web -> Veri gecisleri test edildi" },
-          { "kind": "ok", "text": "Degisiklik tamam, diger bolumler korundu." }
-        ]
-      },
-      "notes": "23. Canlı tasarım ve özellik ekleme: Şimdi salondan bir istek alalım (düğme rengi, kart düzeni ya da küçük bir arama kutusu) ve canlıda ajana yaptırıp tarayıcıda yenileyelim.",
-      "guide": "Salondan 1 küçük değişiklik fikri alıp canlı uygulayın.",
-      "caps": [
-        "Adım adım küçük değişikliklerle ürünü canlıda istediğin hâle getirirsin."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "checklist",
-      "topic": "2. Yarı · Başka Yeri Bozmuş mu?",
-      "title": "Düzeltmeden sonra 3 hızlı kontrol",
-      "minutes": 4,
-      "data": {
-        "items": [
-          {
-            "text": "Düzeltilmesini istediğin yer gerçekten düzeldi mi?",
-            "state": "warn",
-            "tag": "Hedef"
-          },
-          {
-            "text": "Daha önce çalışan düğmeler hâlâ çalışıyor mu?",
-            "state": "warn",
-            "tag": "Eski işlev"
-          },
-          {
-            "text": "Tarayıcıyı daraltınca (telefon ekranı) taşma var mı?",
-            "state": "warn",
-            "tag": "Mobil"
-          }
-        ]
-      },
-      "notes": "24. Başka yeri bozmuş mu?: Ajan bir yeri düzeltirken bazen yanındaki şeyi bozabilir. O yüzden her değişiklikten sonra 20 saniyelik bu 3 kontrolü yapmak altın değerindedir.",
-      "guide": "Tarayıcıyı daraltıp mobil görünümü canlı gösterin.",
-      "caps": [
-        "Bir yeri düzeltirken başka bir yer bozulmuş olabilir; mutlaka tekrar dene."
-      ],
-      "capAt": [0]
-    },
-    {
-      "type": "quiz",
-      "topic": "2. Yarı · Mobil Bozulursa Ne Yaparsın?",
-      "title": "Filtre düzeldi ama telefon taştıysa?",
-      "minutes": 4,
-      "data": {
-        "question": "Ajan filtreyi düzeltti ama telefonda kartlar yana taşmaya başladı. En doğru hamle nedir?",
-        "options": [
-          "Tüm projeyi silip sıfırdan yeni sohbet açmak",
-          "Ekran görüntüsüyle yalnız mobil CSS kuralının düzeltilmesini istemek",
-          "Telefon kullanıcılarını boş vermek",
-          "Ajana 'siteyi daha güzel yap' demek"
-        ],
-        "answer": 1,
-        "why": "Çalışan filtreyi koruyup yalnız bozulan dar ekran stilini düzelttirmek en hızlı ve güvenli yoldur."
-      },
-      "notes": "25. Mobil bozulursa: Küçük bir yan etki çıkınca projeyi çöpe atma. Ekran görüntüsü atıp 'filtreye dokunma, yalnız mobilde taşmayı çöz' de.",
-      "guide": "Oylamayı yapıp ekran görüntüsüyle hata göstermenin gücünü hatırlatın.",
-      "caps": [
-        "Ekran görüntüsü + dar düzeltme isteği = en hızlı çözüm."
-      ],
-      "capAt": [0]
+      "notes": "10 dakika ara. Dönüşte canlı demoları (klasör düzenleme, tablo çıkarma, web sitesi) sırayla çalıştıracağız.",
+      "guide": "Canli-Demolar klasörünü ve ajan oturumunu hazır tutun."
     },
     {
       "type": "desk",
-      "topic": "2. Yarı · Küçük Araç ve Script",
-      "title": "Sadece site değil: küçük araç yaptırma",
+      "topic": "2. Yarı · Canlı Demo 1: Klasör ve Dosyalar",
+      "title": "Dağınık klasörü tek komutla düzenleme",
       "minutes": 4,
       "data": {
         "folder": "Odevler",
         "image": "rapor.png",
-        "request": "Bu klasördeki 50 dosyanın adını tarihe göre düzenli hâle getir.",
-        "refuse": "Normal sohbette klasördeki 50 dosyanın adını değiştiremem.",
+        "request": "Bu klasördeki 50 karışık dosyayı ders adına ve tarihe göre düzenli klasörlere ayır.",
+        "refuse": "Normal sohbette bilgisayarındaki klasöre dokunup dosyaları düzenleyemem.",
         "steps": [
-          { "text": "50 dosya tarandı", "ok": true },
-          { "text": "İsimlendirme scripti çalışıyor...", "spin": true },
-          { "text": "Tüm dosyalar düzenli adlandırıldı", "ok": true }
+          { "text": "50 dosya tarandı ve plan sunuldu", "ok": true },
+          { "text": "Onay sonrası dosyalar taşınıyor...", "spin": true },
+          { "text": "Tüm dosyalar düzenli klasörlendi", "ok": true }
         ]
       },
-      "notes": "26. Küçük araç ve script: Mesela elinde 50 tane karışık isimli dosya ya da bozuk bir Excel tablosu var. Ajana 'bunu düzenleyen küçük bir script yaz ve çalıştır' diyebilirsin; elle 1 saat sürecek iş 10 saniyede biter.",
-      "guide": "Dosya düzenleme, PDF birleştirme ve Excel temizleme gibi herkesin yaşadığı dertleri örnekleyin.",
+      "notes": "17. Canlı demo 1 (2. Yarı · 60 dk): İlk canlı örneğimiz kod veya web sitesi değil; herkesin yaşadığı dağınık klasör derdi. Ajana önce planı soruyoruz, onay verince 1 saatlik işi 10 saniyede düzenliyor.",
+      "guide": "Canlıda küçük bir örnek klasörü düzenlettirebilir veya terminalde script ürettirip gösterebilirsiniz.",
       "caps": [
-        "Elle 1 saat sürecek sıkıcı bilgisayar işini ajana 10 saniyede yaptırabilirsin."
+        "Ajan önce neyi nereye taşıyacağını planlar, onaylayınca saniyeler içinde düzenler."
       ],
       "capAt": [0]
     },
     {
       "type": "illustration",
-      "topic": "2. Yarı · PDF, Tablo ve Sunum",
-      "title": "PDF ve verilerden tablo ve sunum çıkarma",
-      "minutes": 4,
+      "topic": "2. Yarı · Canlı Demo 2: PDF ve Notlar",
+      "title": "PDF ve notlardan karşılaştırma tablosu çıkarma",
+      "minutes": 5,
       "data": {
         "panels": [
           {
@@ -717,25 +469,229 @@ window.DECK = {
             "lines": [
               "Kaynak|Her satırı makaleyle eşleştir",
               "Sayı|İstatistikleri ham veriyle doğrula",
-              "Kaydet|Düzenli .md veya tablo dosyası yaz"
+              "Kaydet|Düzenli .md dosyası yaz"
             ]
           },
           {
             "kind": "phone",
-            "caption": "Hazır teslim",
+            "caption": "Hazır çıktı",
             "lines": [
-              "Karşılaştırma tablosu + sunum",
-              "Kod yazmadan saatler kazandırdı"
+              "Karşılaştırma tablosu hazır",
+              "Tek satır kod yazmadan saatler kazandı"
             ]
           }
         ]
       },
-      "notes": "27. PDF, tablo ve sunum: Kod yazmayan bölümler için ajan tam bir süper güç. 5 PDF makaleyi tek klasöre koyup karşılaştırma tablosu ve sunum taslağı çıkarabilirsin.",
-      "guide": "Mühendislik dışındaki öğrencilerin bunu ödev ve tez araştırmasında nasıl kullanacağını vurgulayın.",
+      "notes": "18. Canlı demo 2: Ödev, tez veya sunum hazırlarken 5 farklı kaynağı tek klasöre koyup ajandan karşılaştırma tablosu çıkarmasını isteyebilirsin. Önemli olan 'dosyada olmayanı uydurma' kuralını eklemek.",
+      "guide": "1. gündeki staj ilanları tablosuyla benzer mantığın makale/PDF işinde de çalıştığını gösterin.",
       "caps": [
-        "Kod yazmasan bile PDF tarama, tablo ve sunum işlerinde ajan büyük hız kazandırır."
+        "Birden fazla PDF ve nottan dakikalar içinde karşılaştırma tablosu çıkarabilirsin."
       ],
       "capAt": [0]
+    },
+    {
+      "type": "checklist",
+      "topic": "2. Yarı · Çıktı Kontrolü",
+      "title": "Ajanın yaptığı işte ilk bakacağın 3 şey",
+      "minutes": 4,
+      "data": {
+        "items": [
+          {
+            "text": "Tarihler, sayılar ve isimler ham kaynakla birebir tutuyor mu?",
+            "state": "warn",
+            "tag": "Doğruluk"
+          },
+          {
+            "text": "Kaynakta olmayan bir cümle veya link uydurulmuş mu?",
+            "state": "warn",
+            "tag": "Uydurma"
+          },
+          {
+            "text": "İstediğin biçime ve kapsama sadık kalınmış mı?",
+            "state": "warn",
+            "tag": "Kapsam"
+          }
+        ]
+      },
+      "notes": "19. Çıktı kontrolü: Dosya düzenleme de olsa, PDF tablosu da olsa, web sitesi de olsa — onay vermeden önce bu 3 şeye 30 saniye bakmak her zaman zorunludur.",
+      "guide": "Kontrolün hızlı ama vazgeçilmez olduğunu vurgulayın.",
+      "caps": [
+        "30 saniyelik 3 kontrol: doğruluk, uydurma ve kapsam."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "demo",
+      "topic": "2. Yarı · Canlı Demo 3: Web Sitesi Yaptırma",
+      "title": "Tek bir .md dosyasından web sitesi yaptıralım",
+      "minutes": 8,
+      "data": {
+        "goal": "Aynı 6 kuralla *profil.md* notundan çalışan bir web sitesi ürettirelim.",
+        "promptTitle": "Ajana verdiğimiz komut",
+        "prompt": "Yalnız profil.md verisiyle Türkçe tek sayfa portfolyo yap. Üstte ad, bölüm ve kısa özet; altta 3 proje kartı ve çalışan kategori filtresi ('Tümü', 'Web', 'Veri') olsun. Sahte proje, kayıt formu ve klişe gradyan olmasın. Önce planı göster, onaylayınca index.html ve style.css yaz.",
+        "notice": [
+          "Önce planı gösterip onay bekledi mi?",
+          "Tüm bilgiler profil.md ile tutuyor mu?",
+          "Kategori filtresi gerçekten çalışıyor mu?"
+        ],
+        "fallback": "Hazır örnek siteyi açıp kodunu ve görünümünü birlikte inceleyelim."
+      },
+      "notes": "20. Canlı demo 3 — Web sitesi yaptırma: Şimdi aynı ajan yönetim kurallarını bir web sitesi üretiminde canlı görelim. Dikkat edin: burada web geliştirme dersi yapmıyoruz, ajana tek bir .md dosyasından nasıl çalışan ürün ürettirdiğimizi görüyoruz.",
+      "guide": "Canli-Demolar/2-gun-proje-vitrini klasörüyle çalıştırın; takılırsa 'Örnek siteyi aç' bağlantısını kullanın.",
+      "caps": [
+        "Aynı 6 kuralla tek bir .md dosyasından dakikalar içinde çalışan web sitesi çıkar."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "editor",
+      "topic": "2. Yarı · İlk Çıktı Neden Taslaktır?",
+      "title": "Ajanın ürettiği dosyalara nasıl bakarız?",
+      "minutes": 4,
+      "data": {
+        "app": "VS Code",
+        "cursor": true,
+        "from": "profil.md",
+        "open": "index.html",
+        "panel": "Üretim ve Kontrol",
+        "files": [
+          { "name": "profil.md" },
+          { "name": "index.html", "isNew": true },
+          { "name": "style.css", "isNew": true }
+        ],
+        "fromContent": [
+          "# Deniz Kaya · Proje Vitrini",
+          "1. Kampüs Yemek Analizi (Veri)",
+          "2. Topluluk Etkinlik Vitrini (Web)",
+          "3. Ders Notu Arama Aracı (Web)"
+        ],
+        "content": [
+          "<header>Deniz Kaya · Proje Vitrini</header>",
+          "<nav>Tümü | Web | Veri</nav>",
+          "<section class='grid'>3 proje kartı</section>",
+          "<script>kategori filtresi</script>"
+        ],
+        "agentSteps": [
+          "profil.md: gerçek verilerimiz",
+          "index.html: içerik ve filtre",
+          "style.css: renk ve düzen"
+        ]
+      },
+      "notes": "21. İlk çıktı taslaktır: İlk sürüm işin %80'ini saniyelerde kurar. Kod bilmesen bile veri, içerik ve görünüm ayrımını gördüğünde ajana tam nereyi değiştireceğini söyleyebilirsin.",
+      "guide": "Tarayıcıda çıkan siteyi açıp salondan 1 beğendikleri, 1 değiştirmek istedikleri şeyi alın.",
+      "caps": [
+        "İlk sürüm bitiş değil, taslaktır; kalite 1–2 temiz düzeltmede gelir."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "terminal",
+      "topic": "2. Yarı · Canlı Nokta Atışı Düzeltme",
+      "title": "Başka yeri bozmadan tek noktayı iyileştirme",
+      "minutes": 5,
+      "data": {
+        "app": "Terminal · Düzeltme",
+        "cursor": true,
+        "lines": [
+          { "kind": "cmd", "text": "ajan \"secili filtre dugmesi koyu zemin beyaz yazi olsun, yalniz style.css degissin\"" },
+          { "kind": "out", "text": "style.css guncellendi (4 satir)" },
+          { "kind": "say", "text": "Kontrol: Tumu -> Web -> Veri gecisleri test edildi" },
+          { "kind": "ok", "text": "Degisiklik tamam, diger bolumler korundu." }
+        ]
+      },
+      "notes": "22. Canlı düzeltme: Salondan gelen küçük bir isteği canlıda ajana yaptırıyoruz. 'Yalnız şu dosyadaki şu kısmı değiştir, gerisine dokunma' dediğimizde hem hızlı hem güvenli ilerliyoruz.",
+      "guide": "Canlı sitede 1 küçük görsel veya metin değişikliği yaptırıp tarayıcıda yenileyin.",
+      "caps": [
+        "Dar kapsamlı düzeltme isteği, çalışan yerleri bozmadan işi iyileştirir."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "checklist",
+      "topic": "2. Yarı · Yan Etki Kontrolü",
+      "title": "Düzeltmeden sonra 3 hızlı kontrol",
+      "minutes": 4,
+      "data": {
+        "items": [
+          {
+            "text": "Düzeltilmesini istediğin sorun gerçekten çözüldü mü?",
+            "state": "warn",
+            "tag": "Hedef"
+          },
+          {
+            "text": "Daha önce çalışan düğmeler veya veriler hâlâ sağlam mı?",
+            "state": "warn",
+            "tag": "Yan etki"
+          },
+          {
+            "text": "Dar ekranda (telefon görünümü) taşma var mı?",
+            "state": "warn",
+            "tag": "Ekran"
+          }
+        ]
+      },
+      "notes": "23. Yan etki kontrolü: Ajan bir yeri düzeltirken başka bir yeri bozabilir. O yüzden her değişiklikten sonra 20 saniyelik bu kontrolü yapmak alışkanlık olmalı.",
+      "guide": "Tarayıcıyı daraltarak telefon görünümünü canlı kontrol edin.",
+      "caps": [
+        "Bir hatayı çözen değişiklik başka bir yeri bozmuş olabilir; tekrar dene."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "compare",
+      "topic": "2. Yarı · Robot Dilini ve Şablonu Kırmak",
+      "title": "Şablon görüntüyü ve robot dilini nasıl kırarız?",
+      "minutes": 4,
+      "data": {
+        "left": {
+          "label": "Belli olan AI çıktısı",
+          "items": [
+            "Metinde 'günümüz dijital dünyasında...' gibi şişkin kalıplar.",
+            "Tasarımda mor gradyan, ağır gölge, her yerde emoji.",
+            "Sahte sayılar ve yapay övgü cümleleri."
+          ]
+        },
+        "right": {
+          "label": "İnsan elinden çıkmış gibi",
+          "items": [
+            "Kısa, düz, kendi sesinle sade cümleler.",
+            "Sade renk, net hiyerarşi, gereksiz efekt yok.",
+            "Yalnız gerçek veri ve dürüst anlatım."
+          ],
+          "focus": [0, 1, 2]
+        },
+        "verdict": "Hem yazıda hem tasarımda şablonu kır; yönü sen ver."
+      },
+      "notes": "24. Robot dilini ve şablonu kırmak: Sadece sitelerde değil, ödev ve rapor yazdırırken de aynı dert var. 'Klişe giriş cümlesi yazma, kısa ve düz Türkçe yaz' dediğinde çıktı hemen doğallaşır.",
+      "guide": "Sık görülen yapay zekâ klişe cümlelerinden 1–2 komik örnek verin.",
+      "caps": [
+        "Klişe cümleleri ve gereksiz efektleri yasakladığında işin özgün durur."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "chat",
+      "topic": "2. Yarı · Sadece Yazı Değil",
+      "title": "Ekran görüntüsü ve dosyayla ajana dert anlatmak",
+      "minutes": 4,
+      "data": {
+        "app": "Ajan · Görsel Geri Bildirim",
+        "messages": [
+          {
+            "from": "user",
+            "text": "[ekran-goruntusu.png] Bak, sağdaki kart başlığı telefonda kesilmiş. Sadece bunu düzelt.",
+            "beat": 0
+          },
+          {
+            "from": "ai",
+            "text": "Görüntüde gördüm: başlık tek satıra zorlanmış. Satır kırmayı açtım, artık kesilmiyor.",
+            "beat": 1
+          }
+        ],
+        "note": "Bazen 10 satır yazmak yerine *1 ekran görüntüsü* atmak işi 5 saniyede çözer."
+      },
+      "notes": "25. Ekran görüntüsüyle dert anlatmak: Modern ajanlar görsel de okuyabiliyor. Bir hata mesajını, beğendiğin bir tasarımı ya da bozuk bir tabloyu ekran görüntüsü alıp doğrudan ajana atabilirsin.",
+      "guide": "Uzun uzun tarif etmek yerine ekran görüntüsü atmanın ne kadar hız kazandırdığını vurgulayın."
     },
     {
       "type": "compare",
@@ -755,33 +711,79 @@ window.DECK = {
           "items": [
             "Ne istediğini ve ne istemediğini net anlatmak.",
             "Çıkan işi açıp gözünle ve tıklayarak denemek.",
-            "Hatayı 'ne yaptım, ne bekledim, ne oldu' diye yazmak."
+            "Hatayı 3 parçada (ne yaptım/bekledim/oldu) yazmak."
           ],
           "focus": [0, 1, 2]
         },
         "verdict": "İyi ajan kullanıcısı olmak için yazılımcı olmak şart değil."
       },
-      "notes": "28. Kod bilmeden yönetmek: En önemli mesajlardan biri bu. Kodu ajan yazıyor; senin işin ne istediğini bilmek, sonucu denemek ve doğru geri bildirim vermek.",
-      "guide": "Teknik olmayan bölümlerdeki öğrencilerin özgüvenini yükselten bu mesajı net verin.",
+      "notes": "26. Kod bilmeden yönetmek: En önemli mesaj bu. İşi ajan yürütüyor; senin görevin ne istediğini bilmek, sonucu denemek ve doğru yönlendirmek.",
+      "guide": "Mühendislik dışındaki öğrencilerin özgüvenini yükselten bu mesajı net verin.",
       "caps": [
-        "İyi yönlendiren ve iyi test eden herkes ajanla gerçek ürün çıkarabilir."
+        "İyi yönlendiren ve iyi test eden herkes ajanla gerçek iş çıkarabilir."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "quiz",
+      "topic": "2. Yarı · En Sık Hata Testi",
+      "title": "Ajan aynı hatada 3 kez takıldıysa ne yaparsın?",
+      "minutes": 3,
+      "data": {
+        "question": "Uzun bir sohbette ajan aynı hatayı 3 kez üst üste tekrarladı. En doğru hamle nedir?",
+        "options": [
+          "Aynı sohbette büyük harflerle daha sert yazmak",
+          "Temiz yeni bir oturum açıp mevcut durumu ve hatayı 3 cümlede net vermek",
+          "Ajandan tamamen vazgeçmek",
+          "100 satırlık eski sohbeti olduğu gibi tekrar yapıştırmak"
+        ],
+        "answer": 1,
+        "why": "Şişmiş sohbet ajanın dikkatini dağıtır; temiz oturumda net özet ve hata çıktısı vermek anında çözer."
+      },
+      "notes": "27. En sık hata testi: Bugün konuştuğumuz en pratik kurtarma hareketi bu. Ajan döngüye girdiyse aynı sohbette inatlaşma, temiz oturum aç.",
+      "guide": "Hızlı el kaldırmayla oylama yapın.",
+      "caps": [
+        "Döngüye giren sohbette inatlaşma; temiz oturum aç ve net özet ver."
       ],
       "capAt": [0]
     },
     {
       "type": "activity",
-      "topic": "2. Yarı · Birlikte Deneyelim",
-      "title": "Siz ne yaptırmak isterdiniz?",
+      "topic": "2. Yarı · Bölüm Bazlı Atölye",
+      "title": "Kendi işin için 4 satırlık ajan görevi yaz",
       "minutes": 5,
       "data": {
         "minutes": 3,
-        "instruction": "Kendi işin veya bölümün için bir fikir seç. *Ne üretsin, nereden okusun, ne eklemesin* 3 cümlede yaz.",
-        "example": "Topluluk etkinlik sayfası yap. Bilgileri etkinlikler.md'den al. Kayıt formu ve sahte etkinlik ekleme."
+        "instruction": "Kendi bölümünden bir iş seç. *Kaynak, hedef, yasak ve kontrol* kuralını 4 satırda yaz.",
+        "example": "Kaynak: makaleler/ · Hedef: 4 sütunlu karşılaştırma tablosu · Yasak: uydurma sayı yok · Kontrol: önce taslağı göster."
       },
-      "notes": "29. Birlikte deneyelim: 3 dakika herkes kendi fikrini 3 sade cümleyle yazsın. Son 2 dakikada 2 kişinin fikrini salonda okuyup birlikte keskinleştirelim.",
-      "guide": "3 dk yazım + 2 dk salondan 2 fikri okuyup 'daha net nasıl söylerdik?' diye geliştirin.",
+      "notes": "28. Atölye: 3 dakika herkes kendi gerçek bir işi için 4 satırlık ajan görevi yazsın. Son 2 dakikada salondan birini seçip bir sonraki slaytta canlı ajana yaptıracağız.",
+      "guide": "3 dk yazım verin, ardından gönüllü bir öğrencinin görevini seçin.",
       "caps": [
-        "3 net cümleyle aklındaki fikri ajanın hemen yapabileceği işe çevirebilirsin."
+        "4 net satır: kaynak + hedef + yasak + kontrol."
+      ],
+      "capAt": [0]
+    },
+    {
+      "type": "demo",
+      "topic": "2. Yarı · Salondan Canlı Deneme",
+      "title": "Salondan 1 kişinin işini canlı ajana yaptıralım",
+      "minutes": 4,
+      "data": {
+        "goal": "Salondan seçtiğimiz *gerçek bir görevi* 6 kuralımızla canlı çalıştıralım.",
+        "promptTitle": "Salondan gelen görev şablonu",
+        "prompt": "Kaynak: [öğrencinin dosyası veya konusu]. Hedef: [net çıktı]. Yasak: bilmediğini uydurma, önce bana sor. Henüz dosya yazma, önce 4 maddelik planı göster.",
+        "notice": [
+          "Önce planı sundu mu?",
+          "Eksik veya belirsiz bir yer varsa sordu mu?",
+          "Çıktı 30 saniyede kontrol edilebiliyor mu?"
+        ],
+        "fallback": "Vakit daralırsa salondan 2 kişinin yazdığı görevi ekranda birlikte keskinleştirelim."
+      },
+      "notes": "29. Salondan canlı deneme: Günün en keyifli anı: bir öğrencinin kendi gerçek işini alıp canlı ekranda önce planlatıyor, sonra ilk çıktısını birlikte yorumluyoruz.",
+      "guide": "Süre 4 dakikayı aşmasın; ajanın planı sunması bile bütün dersi kanıtlar.",
+      "caps": [
+        "Öğrendiğimiz 6 kuralı herhangi bir gerçek işte anında kullanabilirsin."
       ],
       "capAt": [0]
     },
@@ -792,13 +794,13 @@ window.DECK = {
       "minutes": 3,
       "data": {
         "points": [
-          "Hemen 'yap' deme; önce planı gör, ne istemediğini baştan söyle.",
-          "Tek bir temiz nottan site, küçük araç, tablo ya da sunum üretebilirsin.",
-          "Hata çıkınca 'bozuk' deme: ne yaptım, ne bekledim, ne oldu diye tarif et."
+          "Önce plan yaptır, gerçek kaynak ver, ne istemediğini baştan söyle.",
+          "Küçük adımlarla ilerle; sohbet şişerse temiz oturum aç, hatayı 3 parçada bildir.",
+          "Dosya, PDF, tablo ya da web sitesi: hepsi aynı ajan yönetim disipliniyle çıkar."
         ],
         "next": "Yarın: Her seferinde baştan anlatmamak — İkinci Beyin, kural dosyaları ve çoklu ajan."
       },
-      "notes": "30. 2. Gün kapanış: Bugün sıfırdan çalışan iş çıkarmayı gördük. Yarın bu işi kalıcı sisteme çevireceğiz: ajan bizi nasıl hatırlıyor, birden fazla ajan aynı anda nasıl çalışıyor göreceğiz.",
+      "notes": "30. 2. Gün kapanış: Bugün ajanı usta gibi yönetmeyi ve farklı işlerde (klasör, PDF, web sitesi) canlı çalıştırmayı gördük. Yarın son gün: kendi kalıcı ajan sistemimizi kuracağız.",
       "guide": "Kısa soru-cevap yapıp 2. günü kapatın."
     }
   ]
